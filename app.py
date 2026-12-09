@@ -189,15 +189,34 @@ class BRFSSData:
         return {}
  
  
+# The full XPT is too big for GitHub, so the deployed app reads a small
+# Parquet copy with only the columns used here (made by make_small_data.py).
+# When running locally without it, the app falls back to the full XPT.
+SMALL_DATA_FILE = "brfss_2025_small.parquet"
+
+
 @st.cache_resource(show_spinner="Loading the 2025 BRFSS dataset...")
 def get_explorer():
-    project_folder = Path(__file__).resolve().parent
-    candidates = [project_folder / "LLCP2025.XPT", Path.cwd() / "LLCP2025.XPT"]
-    xpt_path = next((candidate for candidate in candidates if candidate.exists()), None)
+    import json
+    from types import SimpleNamespace
+    folders = [Path(__file__).resolve().parent, Path.cwd()]
+    small = next((f / SMALL_DATA_FILE for f in folders if (f / SMALL_DATA_FILE).exists()), None)
+    if small is not None:
+        import pyarrow.parquet as pq
+        table = pq.read_table(small)
+        labels = json.loads((table.schema.metadata or {}).get(b"question_labels", b"{}"))
+        return BRFSSData(table.to_pandas(), SimpleNamespace(column_names_to_labels=labels))
+    xpt_path = next((f / "LLCP2025.XPT" for f in folders if (f / "LLCP2025.XPT").exists()), None)
     if xpt_path is None:
         raise FileNotFoundError(
-            "LLCP2025.XPT was not found. Place the 2025 BRFSS XPT file in the same folder as app.py."
+            f"Neither {SMALL_DATA_FILE} nor LLCP2025.XPT was found in the same folder as app.py."
         )
+    with open(xpt_path, "rb") as handle:
+        if handle.read(40).startswith(b"version https://git-lfs"):
+            raise FileNotFoundError(
+                "LLCP2025.XPT here is only a Git LFS placeholder, not the real data. "
+                f"Run make_small_data.py on your computer and add {SMALL_DATA_FILE} to the repository."
+            )
     frame, metadata = pyreadstat.read_xport(str(xpt_path))
     return BRFSSData(frame, metadata)
  
@@ -299,8 +318,8 @@ try:
     data = explorer.load_data()
 except Exception as exc:
     st.error("The website could not load the BRFSS data.")
-    st.markdown("**Check that your project folder contains:**")
-    st.code("LLCP2025.XPT\napp.py")
+    st.markdown("**Check that your project folder contains app.py and one of these:**")
+    st.code("brfss_2025_small.parquet   (made by make_small_data.py)\nLLCP2025.XPT               (full file, local use only)")
     st.exception(exc)
     st.stop()
  
