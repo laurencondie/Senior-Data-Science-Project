@@ -1,2 +1,0 @@
-*.ASC filter=lfs diff=lfs merge=lfs -text
-*.XPT filter=lfs diff=lfs merge=lfs -text
