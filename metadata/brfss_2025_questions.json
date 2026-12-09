@@ -1,0 +1,4311 @@
+[
+  {
+    "variable": "_STATE",
+    "label": "State FIPS Code",
+    "section": "Record Identification",
+    "question": "State FIPS Code",
+    "prologue": "",
+    "value_labels": {
+      "1": "Alabama",
+      "2": "Alaska",
+      "4": "Arizona",
+      "5": "Arkansas",
+      "8": "Colorado",
+      "9": "Connecticut",
+      "10": "Delaware",
+      "11": "District of Columbia",
+      "12": "Florida",
+      "13": "Georgia",
+      "15": "Hawaii",
+      "16": "Idaho",
+      "17": "Illinois",
+      "18": "Indiana",
+      "19": "Iowa",
+      "20": "Kansas",
+      "21": "Kentucky",
+      "22": "Louisiana",
+      "23": "Maine",
+      "24": "Maryland",
+      "25": "Massachusetts",
+      "26": "Michigan",
+      "27": "Minnesota",
+      "29": "Missouri",
+      "30": "Montana",
+      "31": "Nebraska",
+      "33": "New Hampshire",
+      "34": "New Jersey",
+      "35": "New Mexico",
+      "36": "New York",
+      "37": "North Carolina",
+      "38": "North Dakota",
+      "39": "Ohio",
+      "40": "Oklahoma",
+      "41": "Oregon",
+      "42": "Pennsylvania",
+      "44": "Rhode Island",
+      "45": "South Carolina",
+      "46": "South Dakota",
+      "47": "Tennessee",
+      "48": "Texas",
+      "49": "Utah",
+      "50": "Vermont",
+      "51": "Virginia",
+      "53": "Washington",
+      "54": "West Virginia",
+      "55": "Wisconsin",
+      "56": "Wyoming",
+      "66": "Guam",
+      "72": "Puerto Rico"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "FMONTH",
+    "label": "File Month",
+    "section": "Record Identification",
+    "question": "File Month",
+    "prologue": "",
+    "value_labels": {
+      "1": "January",
+      "2": "February",
+      "3": "March",
+      "4": "April",
+      "5": "May",
+      "6": "June",
+      "7": "July",
+      "8": "August",
+      "9": "September",
+      "10": "October",
+      "11": "November",
+      "12": "December"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "IDATE",
+    "label": "Interview Date",
+    "section": "Record Identification",
+    "question": "Interview Date",
+    "prologue": "",
+    "value_labels": {},
+    "year": 2025
+  },
+  {
+    "variable": "IMONTH",
+    "label": "Interview Month",
+    "section": "Record Identification",
+    "question": "Interview Month",
+    "prologue": "",
+    "value_labels": {
+      "1": "January",
+      "2": "February",
+      "3": "March",
+      "4": "April",
+      "5": "May",
+      "6": "June",
+      "7": "July",
+      "8": "August",
+      "9": "September",
+      "10": "October",
+      "11": "November",
+      "12": "December"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "IDAY",
+    "label": "Interview Day",
+    "section": "Record Identification",
+    "question": "Interview Day",
+    "prologue": "",
+    "value_labels": {
+      "1": "Interview Day"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "IYEAR",
+    "label": "Interview Year",
+    "section": "Record Identification",
+    "question": "Interview Year",
+    "prologue": "",
+    "value_labels": {},
+    "year": 2025
+  },
+  {
+    "variable": "DISPCODE",
+    "label": "Final Disposition",
+    "section": "Record Identification",
+    "question": "Final Disposition",
+    "prologue": "",
+    "value_labels": {
+      "1100": "Completed Interview",
+      "1200": "Partial Complete Interview"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SEQNO",
+    "label": "Annual Sequence Number",
+    "section": "Record Identification",
+    "question": "Annual Sequence Number",
+    "prologue": "",
+    "value_labels": {},
+    "year": 2025
+  },
+  {
+    "variable": "_PSU",
+    "label": "Primary Sampling Unit",
+    "section": "Record Identification",
+    "question": "Primary Sampling Unit (Equal to Annual Sequence Number)",
+    "prologue": "",
+    "value_labels": {},
+    "year": 2025
+  },
+  {
+    "variable": "CTELENM1",
+    "label": "Correct telephone number?",
+    "section": "Land Line Introduction",
+    "question": "Is this    (phone number)    ?",
+    "prologue": "Variable only on the land line survey",
+    "value_labels": {
+      "1": "Yes—Go to LL.02, PVTRESD1",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "PVTRESD1",
+    "label": "Private Residence?",
+    "section": "Land Line Introduction",
+    "question": "Is this a private residence?  [READ ONLY IF NECESSARY: “By private residence, we mean someplace like a house or apartment.”]",
+    "prologue": "Variable only on the land line survey",
+    "value_labels": {
+      "1": "Yes—Go to LL.04, STATERE1",
+      "2": "No—Go to LL.03, COLGHOUS",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "COLGHOUS",
+    "label": "Do you live in college housing?",
+    "section": "Land Line Introduction",
+    "question": "Do you live in college housing?",
+    "prologue": "Variable only on the land line survey",
+    "value_labels": {
+      "1": "Yes—Go to LL.04, STATERE1",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "STATERE1",
+    "label": "Resident of State",
+    "section": "Land Line Introduction",
+    "question": "Do you currently live in (state) ?",
+    "prologue": "Variable only on the land line survey",
+    "value_labels": {
+      "1": "Yes—Go to LL.05, CELPHON1",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CELPHON1",
+    "label": "Cellular Telephone",
+    "section": "Land Line Introduction",
+    "question": "Is this a cell telephone?",
+    "prologue": "Variable only on the land line survey",
+    "value_labels": {
+      "2": "Not a cell phone—Go to LL.06, LADULT1",
+      "BLANK": "Missing or Cell Phone Interview"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "LADULT1",
+    "label": "Are you 18 years of age or older?",
+    "section": "Land Line Introduction",
+    "question": "Are you 18 years of age or older?",
+    "prologue": "Variable only on the land line survey",
+    "value_labels": {
+      "1": "Yes—If LL.03, COLGHOUS, is 1 go to LL.09, LANDSEX4; else go to LL.07, NUMADULT",
+      "2": "No—If LL.03, COLGHOUS, is 1 Terminate Phone Call, else go to LL.07, NUMADULT",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "NUMADULT",
+    "label": "Number of Adults in Household",
+    "section": "Land Line Introduction",
+    "question": "I need to randomly select one adult who lives in your household to be interviewed. Excluding adults living away from home, such as students away at college, how many members of your household, including yourself, are 18 years of age or older?",
+    "prologue": "Variable only on the land line survey",
+    "value_labels": {
+      "1": "Number of adults in the household—Go to LL.09, LANDSEX4",
+      "2": "Number of adults in the household—Go to LL.08, RESPSLC1",
+      "3": "Number of adults in the household—Go to LL.08, RESPSLC1",
+      "4": "Number of adults in the household—Go to LL.08, RESPSLC1",
+      "5": "Number of adults in the household—Go to LL.08, RESPSLC1",
+      "6 - 99": "6 or more—Go to LL.08, RESPSLC1",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "RESPSLC1",
+    "label": "Respondent selection",
+    "section": "Land Line Introduction",
+    "question": "The person in your household that I need to speak with is the adult with the most recent birthday. Are you the adult with the most recent birthday?",
+    "prologue": "Variable only on the land line survey",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Ask for correct respondent",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "LANDSEX4",
+    "label": "Are you male or female?",
+    "section": "Land Line Introduction",
+    "question": "Are you?",
+    "prologue": "Variable only on the land line survey",
+    "value_labels": {
+      "1": "Male",
+      "2": "Female",
+      "BLANK": "Not asked or Missing—Terminate Phone Call"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SAFETIME",
+    "label": "Safe time to talk",
+    "section": "Cell Phone Introduction",
+    "question": "Is this a safe time to talk with you?",
+    "prologue": "Variable only on the cell phone survey",
+    "value_labels": {
+      "1": "Yes—Go to CP.02, CTELNUM1",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CTELNUM1",
+    "label": "Correct Phone Number?",
+    "section": "Cell Phone Introduction",
+    "question": "Is this    (phone number)    ?",
+    "prologue": "Variable only on the cell phone survey",
+    "value_labels": {
+      "1": "Yes—Go to CP.03, CELLFON5",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CELLFON5",
+    "label": "Is this a cell phone?",
+    "section": "Cell Phone Introduction",
+    "question": "Is this a cell phone?",
+    "prologue": "Variable only on the cell phone survey",
+    "value_labels": {
+      "1": "Yes—Go to CP.04, CADULT1",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CADULT1",
+    "label": "Are you 18 years of age or older?",
+    "section": "Cell Phone Introduction",
+    "question": "Are you 18 years of age or older?",
+    "prologue": "Variable only on the cell phone survey",
+    "value_labels": {
+      "1": "Yes—Go to CP.05, CELLSEX4",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CELLSEX4",
+    "label": "Are you male or female?",
+    "section": "Cell Phone Introduction",
+    "question": "Are you?",
+    "prologue": "Variable only on the cell phone survey",
+    "value_labels": {
+      "1": "Male—Go to CP.06, PVTRESD3",
+      "2": "Female—Go to CP.06, PVTRESD3",
+      "BLANK": "Not asked or Missing—Terminate Phone Call"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "PVTRESD3",
+    "label": "Do you live in a private residence?",
+    "section": "Cell Phone Introduction",
+    "question": "Do you live in a private residence?  (By private residence, we mean someplace like a house or apartment.)",
+    "prologue": "Variable only on the cell phone survey",
+    "value_labels": {
+      "1": "Yes—Go to CP.08, CSTATE1",
+      "2": "No—Go to CP.07, CCLGHOUS",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CCLGHOUS",
+    "label": "Do you live in college housing?",
+    "section": "Cell Phone Introduction",
+    "question": "Do you live in college housing?",
+    "prologue": "Variable only on the cell phone survey",
+    "value_labels": {
+      "1": "Yes—Go to CP.08, CSTATE1",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CSTATE1",
+    "label": "Do you currently live in (state) ?",
+    "section": "Cell Phone Introduction",
+    "question": "Do you currently live in (state) ?",
+    "prologue": "Variable only on the cell phone survey",
+    "value_labels": {
+      "1": "Yes—Go to CP.10, LANDLINE",
+      "2": "No—Go to CP.09, RSPSTAT1",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "LANDLINE",
+    "label": "Do you also have a landline telephone?",
+    "section": "Cell Phone Introduction",
+    "question": "Do you also have a landline telephone in your home that is used to make and receive calls?",
+    "prologue": "Variable only on the cell phone survey",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "HHADULT",
+    "label": "Number of Adults in Household",
+    "section": "Cell Phone Introduction",
+    "question": "How many members of your household, including yourself, are 18 years of age or older?",
+    "prologue": "Variable only on the cell phone survey",
+    "value_labels": {
+      "1 - 76": "Number of adults",
+      "77": "Don’t know/Not sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SEXVAR",
+    "label": "Sex of Respondent",
+    "section": "Respondent Sex",
+    "question": "Sex of Respondent",
+    "prologue": "",
+    "value_labels": {
+      "1": "Male—Code=1 if LANDSEX4=1 or CELLSEX4=1",
+      "2": "Female—Code=2 if LANDSEX4=2 or CELLSEX4=2"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "GENHLTH",
+    "label": "General Health",
+    "section": "Health Status Core",
+    "question": "Would you say that in general your health is:",
+    "prologue": "",
+    "value_labels": {
+      "1": "Excellent",
+      "2": "Very good",
+      "3": "Good",
+      "4": "Fair",
+      "5": "Poor",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "PHYSHLTH",
+    "label": "Number of Days Physical Health Not Good",
+    "section": "Healthy Days Core",
+    "question": "Now thinking about your physical health, which includes physical illness and injury, for how many days during the past 30 days was your physical health not good?",
+    "prologue": "",
+    "value_labels": {
+      "1 - 30": "Number of days",
+      "88": "None",
+      "77": "Don’t know/Not sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "MENTHLTH",
+    "label": "Number of Days Mental Health Not Good",
+    "section": "Healthy Days Core",
+    "question": "Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good?",
+    "prologue": "",
+    "value_labels": {
+      "1 - 30": "Number of days",
+      "88": "None",
+      "77": "Don’t know/Not sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "POORHLTH",
+    "label": "Poor Physical or Mental Health",
+    "section": "Healthy Days Core",
+    "question": "During the past 30 days, for about how many days did poor physical or mental health keep you from doing your usual activities, such as self-care, work, or recreation?",
+    "prologue": "",
+    "value_labels": {
+      "1 - 30": "Number of days",
+      "88": "None",
+      "77": "Don’t know/Not sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "PRIMINS2",
+    "label": "What is Your Current Primary Source of Health Care Coverage?",
+    "section": "Health Care Access Core",
+    "question": "What is the current primary source of your health care coverage?",
+    "prologue": "",
+    "value_labels": {
+      "1": "A plan purchased through an employer or union (including plans purchased through another person´s employer)",
+      "2": "A private nongovernmental plan that you or another family member buys on your own",
+      "3": "Medicare",
+      "4": "Medigap",
+      "5": "Medicaid",
+      "6": "Children´s Health Insurance Program (CHIP)",
+      "7": "Military related health care: TRICARE (CHAMPUS) / VA health care / CHAMP- VA",
+      "8": "Indian Health Service",
+      "9": "State sponsored health plan",
+      "10": "Other government program",
+      "88": "No coverage of any type",
+      "77": "Don’t know/Not Sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "PERSDOC3",
+    "label": "Have Personal Health Care Provider?",
+    "section": "Health Care Access Core",
+    "question": "Do you have one person or a group of doctors that you think of as your personal health care provider?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes, only one",
+      "2": "More than one",
+      "3": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "MEDCOST1",
+    "label": "Could Not Aﬀord To See Doctor",
+    "section": "Health Care Access Core",
+    "question": "Was there a time in the past 12 months when you needed to see a doctor but could not because you could not aﬀord it?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CHECKUP1",
+    "label": "Length of time since last routine checkup",
+    "section": "Health Care Access Core",
+    "question": "About how long has it been since you last visited a doctor for a routine checkup?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Within past year (anytime less than 12 months ago)",
+      "2": "Within past 2 years (1 year but less than 2 years ago)",
+      "3": "Within past 5 years (2 years but less than 5 years ago)",
+      "4": "5 or more years ago",
+      "7": "Don’t know/Not sure",
+      "8": "Never",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "EXERANY2",
+    "label": "Exercise in Past 30 Days",
+    "section": "Exercise (Physical Activity) Core",
+    "question": "During the past month, other than your regular job, did you participate in any physical activities or exercises such as running, calisthenics, golf, gardening, or walking for exercise?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "BPHIGH6",
+    "label": "Ever Told Blood Pressure High",
+    "section": "Hypertension Awareness Core",
+    "question": "Have you ever been told by a doctor, nurse or other health professional that you have high blood pressure? (If ´Yes´ and respondent is female, ask ´Was this only when you were pregnant?´.)",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "Yes, but female told only during pregnancy—Go to Section 06.01 CHOLCHK3",
+      "3": "No—Go to Section 06.01 CHOLCHK3",
+      "4": "Told borderline high or pre-hypertensive or elevated blood pressure—Go to Section 06.01 CHOLCHK3",
+      "7": "Don´t know/Not Sure—Go to Section 06.01 CHOLCHK3",
+      "9": "Refused—Go to Section 06.01 CHOLCHK3",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "BPMEDS1",
+    "label": "Currently Taking Prescription Blood Pressure Medication",
+    "section": "Hypertension Awareness Core",
+    "question": "Are you currently taking prescription medicine for your high blood pressure?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CHOLCHK3",
+    "label": "How Long since Cholesterol Checked",
+    "section": "Cholesterol Awareness Core",
+    "question": "About how long has it been since you last had your cholesterol checked?",
+    "prologue": "Cholesterol is a fatty substance found in the blood.",
+    "value_labels": {
+      "1": "Never—Go to Section 07.01 CVDINFR4",
+      "2": "Within the past year (anytime less than one year ago)",
+      "3": "Within the past 2 years (1 year but less than 2 years ago)",
+      "4": "Within the past 3 years (2 years but less than 3 years ago)",
+      "5": "Within the past 4 years (3 years but less than 4 years ago)",
+      "6": "Within the past 5 years (4 years but less than 5 years ago)",
+      "7": "Don’t know/Not Sure—Go to Section 07.01 CVDINFR4",
+      "8": "5 or more years ago",
+      "9": "Refused—Go to Section 07.01 CVDINFR4",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "TOLDHI3",
+    "label": "Ever Told Cholesterol Is High",
+    "section": "Cholesterol Awareness Core",
+    "question": "Have you ever been told by a doctor, nurse or other health professional that your cholesterol is high?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CHOLMED3",
+    "label": "Currently taking medicine for high cholesterol",
+    "section": "Cholesterol Awareness Core",
+    "question": "Are you currently taking medicine prescribed by your doctor or other health professional for your cholesterol?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CVDINFR4",
+    "label": "Ever Diagnosed with Heart Attack",
+    "section": "Chronic Health Conditions Core",
+    "question": "(Ever told) you had a heart attack, also called a myocardial infarction?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CVDCRHD4",
+    "label": "Ever Diagnosed with Angina or Coronary Heart Disease",
+    "section": "Chronic Health Conditions Core",
+    "question": "(Ever told) (you had) angina or coronary heart disease?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CVDSTRK3",
+    "label": "Ever Diagnosed with a Stroke",
+    "section": "Chronic Health Conditions Core",
+    "question": "(Ever told) (you had) a stroke.",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ASTHMA3",
+    "label": "Ever Told Had Asthma",
+    "section": "Chronic Health Conditions Core",
+    "question": "(Ever told) (you had) asthma?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to Section 07.06 CHCSCNC1",
+      "7": "Don’t know/Not Sure—Go to Section 07.06 CHCSCNC1",
+      "9": "Refused—Go to Section 07.06 CHCSCNC1",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ASTHNOW",
+    "label": "Still Have Asthma",
+    "section": "Chronic Health Conditions Core",
+    "question": "Do you still have asthma?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CHCSCNC1",
+    "label": "(Ever told) (you had) skin cancer that is not melanoma?",
+    "section": "Chronic Health Conditions Core",
+    "question": "(Ever told) (you had) skin cancer that is not melanoma?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know / Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CHCOCNC1",
+    "label": "(Ever told) (you had) melanoma or any other types of cancer?",
+    "section": "Chronic Health Conditions Core",
+    "question": "(Ever told) (you had) melanoma or any other types of cancer?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know / Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CHCCOPD3",
+    "label": "Ever told you had C.O.P.D. emphysema or chronic bronchitis?",
+    "section": "Chronic Health Conditions Core",
+    "question": "(Ever told) (you had) C.O.P.D. (chronic obstructive pulmonary disease), emphysema or chronic bronchitis?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know / Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ADDEPEV3",
+    "label": "(Ever told) you had a depressive disorder",
+    "section": "Chronic Health Conditions Core",
+    "question": "(Ever told) (you had) a depressive disorder (including depression, major depression, dysthymia, or minor depression)?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CHCKDNY2",
+    "label": "Ever told you have kidney disease?",
+    "section": "Chronic Health Conditions Core",
+    "question": "Not including kidney stones, bladder infection or incontinence, were you ever told you had kidney disease?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know / Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "HAVARTH4",
+    "label": "Told Had Arthritis",
+    "section": "Chronic Health Conditions Core",
+    "question": "(Ever told) (you had) some form of arthritis, rheumatoid arthritis, gout, lupus, or fibromyalgia?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "DIABETE4",
+    "label": "(Ever told) you had diabetes",
+    "section": "Chronic Health Conditions Core",
+    "question": "(Ever told) (you had) diabetes? (If ´Yes´ and respondent is female, ask ´Was this only when you were pregnant?´. If Respondent says pre-diabetes or borderline diabetes, use response code 4.)",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "Yes, but female told only during pregnancy—Go to Section 08.01 AGE",
+      "3": "No—Go to Section 08.01 AGE",
+      "4": "No, pre-diabetes or borderline diabetes—Go to Section 08.01 AGE",
+      "7": "Don’t know/Not Sure—Go to Section 08.01 AGE",
+      "9": "Refused—Go to Section 08.01 AGE",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "DIABAGE4",
+    "label": "Age When First Told You Had Diabetes",
+    "section": "Chronic Health Conditions Core",
+    "question": "How old were you when you were first told you had diabetes?",
+    "prologue": "",
+    "value_labels": {
+      "1 - 97": "Age in years [97 = 97 and older]",
+      "98": "Don’t know/Not sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "MARITAL",
+    "label": "Marital Status",
+    "section": "Demographics Core",
+    "question": "Are you: (marital status)",
+    "prologue": "",
+    "value_labels": {
+      "1": "Married",
+      "2": "Divorced",
+      "3": "Widowed",
+      "4": "Separated",
+      "5": "Never married",
+      "6": "A member of an unmarried couple",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "EDUCA",
+    "label": "Education Level",
+    "section": "Demographics Core",
+    "question": "What is the highest grade or year of school you completed?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Never attended school or only kindergarten",
+      "2": "Grades 1 through 8 (Elementary)",
+      "3": "Grades 9 through 11 (Some high school)",
+      "4": "Grade 12 or GED (High school graduate)",
+      "5": "College 1 year to 3 years (Some college or technical school)",
+      "6": "College 4 years or more (College graduate)",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "RENTHOM1",
+    "label": "Own or Rent Home",
+    "section": "Demographics Core",
+    "question": "Do you own or rent your home?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Own",
+      "2": "Rent",
+      "3": "Other arrangement",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "NUMHHOL4",
+    "label": "Household Landline Telephones",
+    "section": "Demographics Core",
+    "question": "Not including cell phones or numbers used for computers, fax machines or security systems, do you have more than one landline telephone number in your household?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to Section 08.11 CPDEMO1C",
+      "7": "Don’t know/Not sure—Go to Section 08.11 CPDEMO1C",
+      "9": "Refused—Go to Section 08.11 CPDEMO1C",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "NUMPHON4",
+    "label": "Residential Landline Phones",
+    "section": "Demographics Core",
+    "question": "How many of these landline telephone numbers are residential numbers?",
+    "prologue": "",
+    "value_labels": {
+      "1 - 5": "Residential telephone number(s)",
+      "6": "Residential telephone numbers",
+      "7": "Don’t know/Not Sure",
+      "8": "None",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CPDEMO1C",
+    "label": "Do you have a cell phone for your personal use?",
+    "section": "Demographics Core",
+    "question": "How many cell phones do you have for your personal use? (Last question needed for partial complete.)",
+    "prologue": "",
+    "value_labels": {
+      "1 - 5": "Enter number (1-5)",
+      "6": "Six or more",
+      "7": "Don’t know/Not sure",
+      "8": "None",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "VETERAN3",
+    "label": "Are You A Veteran",
+    "section": "Demographics Core",
+    "question": "Have you ever served on active duty in the United States Armed Forces, either in the regular military or in a National Guard or military reserve unit?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "EMPLOY1",
+    "label": "Employment Status",
+    "section": "Demographics Core",
+    "question": "Are you currently…?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Employed for wages",
+      "2": "Self-employed",
+      "3": "Out of work for 1 year or more",
+      "4": "Out of work for less than 1 year",
+      "5": "A homemaker",
+      "6": "A student",
+      "7": "Retired",
+      "8": "Unable to work",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CHILDREN",
+    "label": "Number of Children in Household",
+    "section": "Demographics Core",
+    "question": "How many children less than 18 years of age live in your household?",
+    "prologue": "",
+    "value_labels": {
+      "1 - 87": "Number of children",
+      "88": "None",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "INCOME3",
+    "label": "Income Level",
+    "section": "Demographics Core",
+    "question": "Is your annual household income from all sources:  (If respondent refuses at any income level, code ´Refused. ´)",
+    "prologue": "",
+    "value_labels": {
+      "1": "Less than $10,000",
+      "2": "Less than $15,000 ($10,000 to < $15,000)",
+      "3": "Less than $20,000 ($15,000 to < $20,000)",
+      "4": "Less than $25,000 ($20,000 to < $25,000)",
+      "5": "Less than $35,000 ($25,000 to < $35,000)",
+      "6": "Less than $50,000 ($35,000 to < $50,000)",
+      "7": "Less than $75,000 ($50,000 to < $75,000)",
+      "8": "Less than $100,000 ($75,000 to < $100,000)",
+      "9": "Less than $150,000 ($100,000 to < $150,000)",
+      "10": "Less than $200,000 ($150,000 to < $200,000)",
+      "11": "$200,000 or more",
+      "77": "Don’t know/Not sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "PREGNANT",
+    "label": "Pregnancy Status",
+    "section": "Demographics Core",
+    "question": "To your knowledge, are you now pregnant?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "WEIGHT2",
+    "label": "Reported Weight in Pounds",
+    "section": "Demographics Core",
+    "question": "About how much do you weigh without shoes? (If respondent answers in metrics, put a 9 in the first column)[Round fractions up.]",
+    "prologue": "",
+    "value_labels": {
+      "50 - 0776": "Weight (pounds)",
+      "7777": "Don’t know/Not sure",
+      "9023 - 9352": "Weight (kilograms)",
+      "9999": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "HEIGHT3",
+    "label": "Reported Height in Feet and Inches",
+    "section": "Demographics Core",
+    "question": "About how tall are you without shoes? (If respondent answers in metrics, put a 9 in the first column)[Round fractions down.]",
+    "prologue": "",
+    "value_labels": {
+      "200 - 711": "Height (ft/inches)",
+      "7777": "Don’t know/Not sure",
+      "9061 - 9998": "Height (meters/centimeters)",
+      "9999": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "DEAF",
+    "label": "Are you deaf or do you have serious diﬃculty hearing?",
+    "section": "Disability Core",
+    "question": "Are you deaf or do you have serious diﬃculty hearing?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "BLIND",
+    "label": "Blind or Diﬃculty seeing",
+    "section": "Disability Core",
+    "question": "Are you blind or do you have serious diﬃculty seeing, even when wearing glasses?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "DECIDE",
+    "label": "Diﬃculty Concentrating or Remembering",
+    "section": "Disability Core",
+    "question": "Because of a physical, mental, or emotional condition, do you have serious diﬃculty concentrating, remembering, or making decisions?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "DIFFWALK",
+    "label": "Diﬃculty Walking or Climbing Stairs",
+    "section": "Disability Core",
+    "question": "Do you have serious diﬃculty walking or climbing stairs?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "DIFFDRES",
+    "label": "Diﬃculty Dressing or Bathing",
+    "section": "Disability Core",
+    "question": "Do you have diﬃculty dressing or bathing?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "DIFFALON",
+    "label": "Diﬃculty Doing Errands Alone",
+    "section": "Disability Core",
+    "question": "Because of a physical, mental, or emotional condition, do you have diﬃculty doing errands alone such as visiting a doctor´s oﬃce or shopping?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SLEPTIM1",
+    "label": "How Much Time Do You Sleep",
+    "section": "Inadequate Sleep Core",
+    "question": "On average, how many hours of sleep do you get in a 24-hour period?",
+    "prologue": "",
+    "value_labels": {
+      "1 - 24": "Number of hours [1-24]",
+      "77": "Don’t know/Not Sure",
+      "99": "Refused",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SMOKE100",
+    "label": "Smoked at Least 100 Cigarettes",
+    "section": "Tobacco Use Core",
+    "question": "Have you smoked at least 100 cigarettes in your entire life? [Note: 5 packs = 100 cigarettes]",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to Section 11.03 USENOW3",
+      "7": "Don’t know/Not Sure—Go to Section 11.03 USENOW3",
+      "9": "Refused—Go to Section 11.03 USENOW3",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SMOKDAY2",
+    "label": "Frequency of Days Now Smoking",
+    "section": "Tobacco Use Core",
+    "question": "Do you now smoke cigarettes every day, some days, or not at all?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Every day",
+      "2": "Some days",
+      "3": "Not at all",
+      "7": "Don´t Know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "USENOW3",
+    "label": "Use of Smokeless Tobacco Products",
+    "section": "Tobacco Use Core",
+    "question": "Do you currently use chewing tobacco, snuﬀ, or snus every day, some days, or not at all? (Snus (Swedish for snuﬀ) is a moist smokeless tobacco, usually sold in small pouches that are placed under the lip against the gum.)",
+    "prologue": "",
+    "value_labels": {
+      "1": "Every day",
+      "2": "Some days",
+      "3": "Not at all",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ECIGNOW3",
+    "label": "Do you now use e-cigarettes, or vaping products every day, some days, or not at all?",
+    "section": "Tobacco Use Core",
+    "question": "Would you say you have never used e-cigarettes or other electronic vaping products in your entire life or now use them every day, use them some days, or used them in the past but do not currently use them at all?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Never used e-cigarettes in your entire life",
+      "2": "Use them every day",
+      "3": "Use them some days",
+      "4": "Used them in the past but do not currently use them at all",
+      "7": "Don’t know / Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ALCDAY4",
+    "label": "Days in past 30 had alcoholic beverage",
+    "section": "Alcohol Consumption Core",
+    "question": "During the past 30 days, how many days per week or per month did you have at least one drink of any alcoholic beverage?  (A 40 ounce beer would count as 3 drinks, or a cocktail drink with 2 shots would count as 2 drinks.)",
+    "prologue": "",
+    "value_labels": {
+      "101 - 107": "Days per week",
+      "201 - 230": "Days in past 30 days",
+      "777": "Don’t know/Not sure—Go to Section 13.01 FLUSHOT7",
+      "888": "No drinks in past 30 days—Go to Section 13.01 FLUSHOT7",
+      "999": "Refused—Go to Section 13.01 FLUSHOT7",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "AVEDRNK4",
+    "label": "Avg alcoholic drinks per day in past 30",
+    "section": "Alcohol Consumption Core",
+    "question": "During the past 30 days, on the days when you drank, about how many drinks did you drink on the average? (A 40 ounce beer would count as 3 drinks, or a cocktail drink with 2 shots would count as 2 drinks.)",
+    "prologue": "",
+    "value_labels": {
+      "1 - 76": "Number of drinks",
+      "88": "None",
+      "77": "Don’t know/Not sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "DRNK3GE5",
+    "label": "Binge Drinking",
+    "section": "Alcohol Consumption Core",
+    "question": "Considering all types of alcoholic beverages, how many times during the past 30 days did you have 5 or more drinks for men or 4 or more drinks for women on an occasion?",
+    "prologue": "",
+    "value_labels": {
+      "1 - 76": "Number of Times",
+      "88": "None",
+      "77": "Don’t know/Not Sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "MAXDRNKS",
+    "label": "Most drinks on single occasion past 30 days",
+    "section": "Alcohol Consumption Core",
+    "question": "During the past 30 days, what is the largest number of drinks you had on any occasion?",
+    "prologue": "",
+    "value_labels": {
+      "1 - 76": "Number of drinks",
+      "77": "Don’t know/Not sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "FLUSHOT7",
+    "label": "Adult ﬂu shot/spray past 12 mos",
+    "section": "Immunization Core",
+    "question": "During the past 12 months, have you had either a ﬂu vaccine that was sprayed in your nose or a ﬂu shot injected into your arm?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to Section 13.03 PNEUVAC4",
+      "7": "Don’t know/Not Sure—Go to Section 13.03 PNEUVAC4",
+      "9": "Refused—Go to Section 13.03 PNEUVAC4"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "FLSHTMY3",
+    "label": "When did you receive your most recent seasonal ﬂu shot/spray?",
+    "section": "Immunization Core",
+    "question": "During what month and year did you receive your most recent ﬂu vaccine that was sprayed in your nose or ﬂu shot injected into your arm?",
+    "prologue": "",
+    "value_labels": {
+      "12024 - 122025": "Month / Year",
+      "777777": "Don’t know/Not Sure",
+      "999999": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "PNEUVAC4",
+    "label": "Pneumonia shot ever",
+    "section": "Immunization Core",
+    "question": "Have you ever had a pneumonia shot also known as a pneumococcal vaccine?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "TETANUS1",
+    "label": "Received Tetanus Shot Since 2005?",
+    "section": "Immunization Core",
+    "question": "Have you received a tetanus shot in the past 10 years?  (If yes, ask: “Was this Tdap, the tetanus shot that also has pertussis or whooping cough vaccine?”)",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes, received Tdap",
+      "2": "Yes, received tetanus shot, but not Tdap",
+      "3": "Yes, received tetanus shot but not sure what type",
+      "4": "No, did not receive any tetanus shot in the past 10 years",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "FRUIT2",
+    "label": "How many times did you eat fruit?",
+    "section": "Fruits and Vegetables Core",
+    "question": "Not including juices, how often did you eat fruit?",
+    "prologue": "",
+    "value_labels": {
+      "101 - 199": "Days",
+      "201 - 299": "Weeks",
+      "300": "Less than once a month",
+      "301 - 399": "Month / Year",
+      "555": "Never",
+      "777": "Don’t know/Not sure",
+      "999": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "FRUITJU2",
+    "label": "How many times did you drink 100 percent PURE fruit juices?",
+    "section": "Fruits and Vegetables Core",
+    "question": "Not including fruit-ﬂavored drinks or fruit juices with added sugar, how often did you drink 100% fruit juice such as apple or orange juice?",
+    "prologue": "",
+    "value_labels": {
+      "101 - 199": "Days",
+      "201 - 299": "Weeks",
+      "300": "Less than once a month",
+      "301 - 399": "Month / Year",
+      "555": "Never",
+      "777": "Don’t know/Not sure",
+      "999": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "FVGREEN1",
+    "label": "How many times did you eat dark green vegetables?",
+    "section": "Fruits and Vegetables Core",
+    "question": "How often did you eat a green leafy or lettuce salad, with or without other vegetables?",
+    "prologue": "",
+    "value_labels": {
+      "101 - 199": "Days",
+      "201 - 299": "Weeks",
+      "300": "Less than once a month",
+      "301 - 399": "Month / Year",
+      "555": "Never",
+      "777": "Don’t know/Not sure",
+      "999": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "FRENCHF1",
+    "label": "How often do you eat french fries or fried potatoes?",
+    "section": "Fruits and Vegetables Core",
+    "question": "How often did you eat any kind of fried potatoes, including french fries, home fries, or hash browns?",
+    "prologue": "",
+    "value_labels": {
+      "101 - 199": "Days",
+      "201 - 299": "Weeks",
+      "300": "Less than once a month",
+      "301 - 399": "Month / Year",
+      "555": "Never",
+      "777": "Don’t know/Not sure",
+      "999": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "POTATOE1",
+    "label": "How Often Do You Eat Potatoes",
+    "section": "Fruits and Vegetables Core",
+    "question": "How often did you eat any other kind of potatoes, or sweet potatoes, such as baked, boiled, mashed potatoes, or potato salad?",
+    "prologue": "",
+    "value_labels": {
+      "101 - 199": "Days",
+      "201 - 299": "Weeks",
+      "300": "Less than once a month",
+      "301 - 399": "Month / Year",
+      "555": "Never",
+      "777": "Don’t know/Not sure",
+      "999": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "VEGETAB2",
+    "label": "How many times did you eat OTHER vegetables?",
+    "section": "Fruits and Vegetables Core",
+    "question": "Not including lettuce salads and potatoes, how often did you eat other vegetables?",
+    "prologue": "",
+    "value_labels": {
+      "101 - 199": "Days",
+      "201 - 299": "Weeks",
+      "300": "Less than once a month",
+      "301 - 399": "Month / Year",
+      "555": "Never",
+      "777": "Don’t know/Not sure",
+      "999": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "HIVTST7",
+    "label": "Ever tested H.I.V.",
+    "section": "HIV/AIDS Core",
+    "question": "Including ﬂuid testing from your mouth, but not including tests you may have had for blood donation, have you ever been tested for H.I.V?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to Modules or Closing Statement",
+      "7": "Don’t know/Not Sure—Go to Modules or Closing Statement",
+      "9": "Refused—Go to Modules or Closing Statement",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "HIVTSTD3",
+    "label": "Month and Year of Last HIV Test",
+    "section": "HIV/AIDS Core",
+    "question": "Not including blood donations, in what month and year was your last H.I.V. test? (If response is before January 1985, code ´777777´.)",
+    "prologue": "",
+    "value_labels": {
+      "11985 - 122026": "Code month and year",
+      "777777": "Don’t know/Not sure",
+      "999999": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "PDIABTS1",
+    "label": "When was your last blood test for high blood sugar?",
+    "section": "Pre-Diabetes",
+    "question": "When was the last time you had a blood test for high blood sugar or diabetes by a doctor, nurse, or other health professional?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Within the past year (anytime less than 12 months ago)",
+      "2": "Within the past 2 years (1 year but less than 2 years)",
+      "3": "Within the past 3 years (2 years but less than 3 years)",
+      "4": "Within the past 5 years (3 to 4 years but less than 5 years ago)",
+      "5": "Within the past 10 years (5 to 9 years but less than 10 years ago)",
+      "6": "10 years ago or more",
+      "7": "Don’t know / Not sure",
+      "8": "Never",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "PREDIAB2",
+    "label": "Ever been told by a doctor or other health professional that you have pre-diabetes or borderline diabetes?",
+    "section": "Pre-Diabetes",
+    "question": "Has a doctor or other health professional ever told you that you had prediabetes or borderline diabetes? (If “Yes” and respondent is female, ask: “Was this only when you were pregnant?”)",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "Yes, during pregnancy",
+      "3": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "DIABTYPE",
+    "label": "What type of diabetes do you have?",
+    "section": "Diabetes",
+    "question": "According to your doctor or other health professional, what type of diabetes do you have?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Type 1",
+      "2": "Type 2",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "INSULIN1",
+    "label": "Now Taking Insulin",
+    "section": "Diabetes",
+    "question": "Are you now taking insulin?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CHKHEMO3",
+    "label": "Times Checked for Glycosylated Hemoglobin",
+    "section": "Diabetes",
+    "question": "About how many times in the past 12 months has a doctor, nurse, or other health professional checked you for A-one-C?",
+    "prologue": "",
+    "value_labels": {
+      "1 - 76": "Number of times [76=76 or more]",
+      "88": "None",
+      "98": "Never heard of “A one C” test",
+      "77": "Don’t know/Not sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "EYEEXAM1",
+    "label": "Last Eye Exam Where Pupils Were Dilated",
+    "section": "Diabetes",
+    "question": "When was the last time you had an eye exam in which the pupils were dilated, making you temporarily sensitive to bright light?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Within the past month (anytime less than 1 month ago)",
+      "2": "Within the past year (1 month but less than 12 months ago)",
+      "3": "Within the past 2 years (1 year but less than 2 years ago)",
+      "4": "2 or more years ago",
+      "7": "Don’t know/Not sure",
+      "8": "Never",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "DIABEYE1",
+    "label": "When was the last time they took a photo of the back of your eye?",
+    "section": "Diabetes",
+    "question": "When was the last time doctor, nurse or other health professional took a photo of the back of your eye with a specialized camera?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Within the past month (anytime less than 1 month ago)",
+      "2": "Within the past year (1 month but less than 12 months ago)",
+      "3": "Within the past 2 years (1 year but less than 2 years ago)",
+      "4": "2 or more years ago",
+      "7": "Don’t know/Not sure",
+      "8": "Never",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "DIABEDU1",
+    "label": "When was the last time you took a course or class in how to manage your diabetes?",
+    "section": "Diabetes",
+    "question": "When was the last time you took a course or class in how to manage your diabetes yourself?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Within the past year (anytime less than 12 months ago)",
+      "2": "Within the last 2 years (1 year but less than 2 years ago)",
+      "3": "Within the last 3 years (2 years but less than 3 years ago)",
+      "4": "Within the last 5 years (3 to 4 years but less than 5 years ago)",
+      "5": "Within the last 10 years (5 to 9 years but less than 10 years ago)",
+      "6": "10 years ago or more",
+      "7": "Don’t know/Not sure",
+      "8": "Never",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "FEETSORE",
+    "label": "Ever Had Feet Sores or Irritations Lasting More Than Four Weeks",
+    "section": "Diabetes",
+    "question": "Have you ever had any sores or irritations on your feet that took more than four weeks to heal?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ARTHEXER",
+    "label": "Dr. Suggest Use of Physical Activity or Exercise for Arthritis or Joint Symptoms",
+    "section": "Arthritis",
+    "question": "Has a doctor or other health professional ever suggested physical activity or exercise to help your arthritis or joint symptoms? (If the respondent is unclear about whether this means an increase or decrease in physical activity, this means increase.)",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don´t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ARTHEDU",
+    "label": "Ever Taken Class in Managing Arthritis or Joint Symptoms",
+    "section": "Arthritis",
+    "question": "Have you ever taken an educational course or class to teach you how to manage problems related to your arthritis or joint symptoms?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don´t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "LMTJOIN3",
+    "label": "Limited Because of Joint Symptoms",
+    "section": "Arthritis",
+    "question": "Are you now limited in any way in any of your usual activities because of arthritis or joint symptoms?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ARTHDIS2",
+    "label": "Does Arthritis Aﬀect Whether You Work",
+    "section": "Arthritis",
+    "question": "Do arthritis or joint symptoms now aﬀect whether you work, the type of work you do or the amount of work you do?",
+    "prologue": "In this next question we are referring to work for pay.",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "JOINPAI2",
+    "label": "How Bad Was Joint Pain",
+    "section": "Arthritis",
+    "question": "During the past 30 days, how bad was your joint pain on average on a scale of 0 to 10 where 0 is no pain and 10 is pain or aching as bad as it can be?",
+    "prologue": "Please think about the past 30 days, keeping in mind all of your joint pain or aching and whether or not you have taken medication.",
+    "value_labels": {
+      "0 - 10": "Enter number [0-10]",
+      "77": "Don’t know/Not Sure",
+      "99": "Refused",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "PSATEST1",
+    "label": "Ever Had PSA Test",
+    "section": "Prostate Cancer Screening",
+    "question": "Have you ever had a P.S.A. test?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to Module 04.05 PCSTALK2",
+      "7": "Don’t know/Not Sure—Go to Module 04.05 PCSTALK2",
+      "9": "Refused—Go to Module 04.05 PCSTALK2",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "PSATIME1",
+    "label": "Time Since Most Recent PSA Test",
+    "section": "Prostate Cancer Screening",
+    "question": "About how long has it been since your most recent P.S.A. test?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Within the past year (anytime less than 12 months ago)",
+      "2": "Within the past 2 years (1 year but less than 2 years ago)",
+      "3": "Within the past 3 years (2 years but less than 3 years ago)",
+      "4": "Within the past 5 years (3 years but less than 5 years ago)",
+      "5": "5 or more years ago",
+      "7": "Don’t know/Not Sure",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "PCPSARS2",
+    "label": "What was the MAIN reason you had this PSA test?",
+    "section": "Prostate Cancer Screening",
+    "question": "What was the main reason you had this P.S.A. test – was it …?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Part of a routine exam",
+      "2": "Because of a problem",
+      "3": "Other reason",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "PSASUGS1",
+    "label": "Who first suggested this P.S.A. test?",
+    "section": "Prostate Cancer Screening",
+    "question": "Who first suggested (a or this) P.S.A. test: you, your doctor, or someone else?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Self",
+      "2": "Doctor, nurse, health care professional",
+      "3": "Someone else",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "PCSTALK2",
+    "label": "Did you talk about the advantages or disadvantages of P.S.A. test",
+    "section": "Prostate Cancer Screening",
+    "question": "When you met with a doctor, nurse, or other health professional, did they ever talk about the advantages, the disadvantages, or both advantages and disadvantages of the prostate-specific antigen or P.S.A. test?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Advantages",
+      "2": "Disadvantages",
+      "3": "Both Advantages and Disadvantages",
+      "4": "Neither",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CNCRDIFF",
+    "label": "How Many Types of Cancer?",
+    "section": "Cancer Survivorship: Type of Cancer",
+    "question": "How many diﬀerent types of cancer have you had?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Only one",
+      "2": "Two",
+      "3": "Three or more",
+      "7": "Don’t know/Not Sure—Go to next module",
+      "9": "Refused—Go to next module",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CNCRAGE",
+    "label": "Age Told Had Cancer",
+    "section": "Cancer Survivorship: Type of Cancer",
+    "question": "At what age were you told that you had cancer?  (If Response = 2 (Two) or 3 (Three or more), ask: “At what age was your first diagnosis of cancer?”)",
+    "prologue": "",
+    "value_labels": {
+      "1 - 97": "Age in years (97=97 and older)",
+      "98": "Don’t know/Not Sure",
+      "99": "Refused",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CNCRTYP2",
+    "label": "Type of Cancer",
+    "section": "Cancer Survivorship: Type of Cancer",
+    "question": "What kind of cancer is it?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Bladder",
+      "2": "Blood",
+      "3": "Bone",
+      "4": "Brain",
+      "5": "Breast",
+      "6": "Cervix/Cervical",
+      "7": "Colon",
+      "8": "Esophagus/Esophageal",
+      "9": "Gallbladder",
+      "10": "Kidney",
+      "11": "Larynx-trachea",
+      "12": "Leukemia",
+      "13": "Liver",
+      "14": "Lung",
+      "15": "Lymphoma",
+      "16": "Melanoma",
+      "17": "Mouth/tongue/lip",
+      "18": "Ovary/Ovarian",
+      "19": "Pancreas/Pancreatic",
+      "20": "Prostate",
+      "21": "Rectum/Rectal",
+      "22": "Skin (non-melanoma)",
+      "23": "Skin (don´t know what kind)",
+      "24": "Soft tissue (muscle or fat)",
+      "25": "Stomach",
+      "26": "Testis/Testicular",
+      "27": "Throat - pharynx",
+      "28": "Thyroid",
+      "29": "Uterus/Uterine",
+      "30": "Other",
+      "77": "Don’t know/Not sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CSRVTRT3",
+    "label": "Currently Receiving Treatment for Cancer",
+    "section": "Cancer Survivorship: Course of Treatment",
+    "question": "Are you currently receiving treatment for cancer?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes—Go to next module",
+      "2": "No, I’ve completed treatment",
+      "3": "No, I’ve refused treatment—Go to next module",
+      "4": "No, I haven’t started treatment—Go to next module",
+      "5": "Treatment was not necessary—Go to next module",
+      "7": "Don’t know/Not Sure—Go to next module",
+      "9": "Refused—Go to next module",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CSRVDOC1",
+    "label": "What Type of Doctor Provides Majority of Your Care",
+    "section": "Cancer Survivorship: Course of Treatment",
+    "question": "What type of doctor provides the majority of your health care? Is it a….",
+    "prologue": "",
+    "value_labels": {
+      "1": "Cancer Surgeon",
+      "2": "Family Practitioner",
+      "3": "General Surgeon",
+      "4": "Gynecologic Oncologist",
+      "5": "General Practitioner, Internist",
+      "6": "Plastic Surgeon, Reconstructive Surgeon",
+      "7": "Medical Oncologist",
+      "8": "Radiation Oncologist",
+      "9": "Urologist",
+      "10": "Other",
+      "77": "Don’t know/Not Sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CSRVSUM",
+    "label": "Did You Receive a Summary of Cancer Treatments Received",
+    "section": "Cancer Survivorship: Course of Treatment",
+    "question": "Did any doctor, nurse, or other health professional ever give you a written summary of all the cancer treatments that you received?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CSRVRTRN",
+    "label": "Ever Receive Instructions From A Doctor For Follow-Up Check-Ups",
+    "section": "Cancer Survivorship: Course of Treatment",
+    "question": "Have you ever received instructions from a doctor, nurse, or other health professional about where you should return or who you should see for routine cancer check-ups after completing treatment for cancer?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to Module 06.06 CSRVINSR",
+      "7": "Don’t know/Not Sure—Go to Module 06.06 CSRVINSR",
+      "9": "Refused—Go to Module 06.06 CSRVINSR",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CSRVINST",
+    "label": "Instructions Written or Printed",
+    "section": "Cancer Survivorship: Course of Treatment",
+    "question": "Were these instructions written down or printed on paper for you?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CSRVINSR",
+    "label": "Did Health Insurance Pay For All Of Your Cancer Treatment",
+    "section": "Cancer Survivorship: Course of Treatment",
+    "question": "With your most recent diagnosis of cancer, did you have health insurance that paid for all or part of your cancer treatment?  (“Health insurance” also includes Medicare, Medicaid, or other types of state health programs.)",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CSRVDEIN",
+    "label": "Ever Denied Insurance Coverage Because Of Your Cancer?",
+    "section": "Cancer Survivorship: Course of Treatment",
+    "question": "Were you ever denied health insurance or life insurance coverage because of your cancer?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CSRVCLIN",
+    "label": "Participate In Clinical Trial As Part Of Cancer Treatment?",
+    "section": "Cancer Survivorship: Course of Treatment",
+    "question": "Did you participate in a clinical trial as part of your cancer treatment?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CSRVPAIN",
+    "label": "Currently Have Physical Pain From Cancer Or Treatment?",
+    "section": "Cancer Survivorship: Pain Management",
+    "question": "Do you currently have physical pain caused by your cancer or cancer treatment?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to next module",
+      "7": "Don’t know/Not Sure—Go to next module",
+      "9": "Refused—Go to next module",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CSRVCTL2",
+    "label": "Is Pain Under Control?",
+    "section": "Cancer Survivorship: Pain Management",
+    "question": "Would you say your pain is currently under control…?",
+    "prologue": "",
+    "value_labels": {
+      "1": "With medication (or treatment)",
+      "2": "Without medication (or treatment)",
+      "3": "Not under control, with medication (or treatment)",
+      "4": "Not under control, without medication (or treatment)",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CIMEMLO1",
+    "label": "Have you experienced diﬃculties with thinking or memory that is happening more often or is getting worse?",
+    "section": "Cognitive Decline",
+    "question": "During the past 12 months, have you experienced diﬃculties with thinking or memory that are happening more often or are getting worse?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to next module",
+      "7": "Don’t know/Not sure—Go to next module",
+      "9": "Refused—Go to next module",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CDWORRY",
+    "label": "Are you worried about these diﬃculties with thinking or memory?",
+    "section": "Cognitive Decline",
+    "question": "Are you worried about these diﬃculties with thinking or memory?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CDDISCU1",
+    "label": "Have you discussed your diﬃculties with thinking with a health care provider?",
+    "section": "Cognitive Decline",
+    "question": "Have you or anyone else discussed your diﬃculties with thinking or memory with a health care provider?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CDHOUS1",
+    "label": "Given up day-to-day chores due to diﬃculties with thinking or memory",
+    "section": "Cognitive Decline",
+    "question": "During the past 12 months, have your diﬃculties with thinking or memory interfered with day-to-day activities, such as managing medications, paying bills, or keeping track of appointments?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CDSOCIA1",
+    "label": "Does diﬃculties with thinking or memory interfere with work or social activities",
+    "section": "Cognitive Decline",
+    "question": "During the past 12 months, have your diﬃculties with thinking or memory interfered with your ability to work or volunteer?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CAREGIV1",
+    "label": "Provided regular care for family or friend",
+    "section": "Caregiver",
+    "question": "During the past 30 days, did you provide regular care or assistance to a friend or family member who has a health problem or disability?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to next module",
+      "7": "Don’t know/Not Sure—Go to next module",
+      "8": "Caregiving recipient died in past 30 days—Go to next module",
+      "9": "Refused—Go to next module",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CRGVREL5",
+    "label": "Relationship Of Person To Whom You Are Giving Care?",
+    "section": "Caregiver",
+    "question": "What is their relationship to you?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Parent, stepparent, or parent-in-law",
+      "2": "Grandparent, step grandparent or grandparent-in-law",
+      "3": "Spouse or partner",
+      "4": "Child or stepchild",
+      "5": "Grandchild or step grandchild",
+      "6": "Sibling, stepsibling, or sibling-in-law",
+      "7": "Other relative",
+      "8": "Friend or non-relative",
+      "77": "Don’t know/Not Sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CRGVPRB4",
+    "label": "What Is The Main Health Problem, Illness, Disability For Care For Person?",
+    "section": "Caregiver",
+    "question": "What is the main health problem or disability that the person you care for has?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Alzheimer´s disease, dementia, or other cognitive impairment—Go to Module 09.05 CRGVNURS",
+      "2": "Heart disease, hypertension, or stroke",
+      "3": "Cancer",
+      "4": "Diabetes",
+      "5": "Injuries including broken bones or traumatic brain injury",
+      "6": "Mental illness such as depression, anxiety, or schizophrenia",
+      "7": "Developmental disorders such as autism, Down syndrome, or spina bifida",
+      "8": "Respiratory conditions such as asthma, emphysema, or chronic obstructive pulmonary disease",
+      "9": "Arthritis/rheumatism",
+      "10": "Hearing or vision loss",
+      "11": "Movement disorders such as Parkinson’s, spinal cord injury, multiple sclerosis or cerebral palsy",
+      "12": "Old age, infirmity, or frailty",
+      "13": "Other",
+      "77": "Don’t know/Not Sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CRGVALZD",
+    "label": "Does Person Being Cared For Have Alzheimer´s Disease?",
+    "section": "Caregiver",
+    "question": "Does the person you care for also have Alzheimer´s disease, dementia or other cognitive impairment disorder?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CRGVNURS",
+    "label": "Help with Nursing or Medical Tasks",
+    "section": "Caregiver",
+    "question": "In the past 30 days, did you provide regular care for this person by helping with nursing or medical tasks such as injections, wound care, or tube feedings?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CRGVPER2",
+    "label": "Managed personal care",
+    "section": "Caregiver",
+    "question": "In the past 30 days, did you provide regular care for this person by managing personal care such as bathing, getting to the bathroom, or helping to eat?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CRGVHOU2",
+    "label": "Managed household tasks",
+    "section": "Caregiver",
+    "question": "In the past 30 days, did you provide regular care for this person by managing household tasks such as help with transportation, shopping, or managing money?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CRGVHRS2",
+    "label": "How Many Hours Do You Provide Care For Person?",
+    "section": "Caregiver",
+    "question": "In an average week, how many hours do you provide regular care or assistance? Would you say…",
+    "prologue": "",
+    "value_labels": {
+      "1": "Less than 20 hours per week (19 hours or less)",
+      "2": "Less than 40 hours per week (more than 19 hours, but less than 40 hours)",
+      "3": "40 hours or more per week",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CRGVLNG2",
+    "label": "How Long Provided Care For Person.",
+    "section": "Caregiver",
+    "question": "For how long have you provided regular care to this person?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Within the past 30 days (anytime less than 30 days ago)",
+      "2": "Within the past 2 years (more than 30 days but less than 2 years ago)",
+      "3": "Within the past 5 years (more than 2 years but less than 5 years ago)",
+      "4": "5 years or more",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "LASTSMK2",
+    "label": "Interval Since Last Smoked",
+    "section": "Tobacco Cessation",
+    "question": "How long has it been since you last smoked a cigarette, even one or two puﬀs?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Within the past month (less than 1 month ago)—Go to next module",
+      "2": "Within the past 3 months (1 month but less than 3 months ago)—Go to next module",
+      "3": "Within the past 6 months (3 months but less than 6 months ago)—Go to next module",
+      "4": "Within the past year (6 months but less than 1 year ago)—Go to next module",
+      "5": "Within the past 5 years (1 year but less than 5 years ago)—Go to next module",
+      "6": "Within the past 10 years (5 years but less than 10 years ago)—Go to next module",
+      "7": "10 years or more—Go to next module",
+      "8": "Never smoked regularly—Go to next module",
+      "77": "Don’t know/Not sure—Go to next module",
+      "99": "Refused—Go to next module",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "STOPSMK2",
+    "label": "Stopped Smoking in past 12 months",
+    "section": "Tobacco Cessation",
+    "question": "During the past 12 months, have you stopped smoking for one day or longer because you were trying to quit smoking?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "MENTCIGS",
+    "label": "Do you usually smoke menthol cigarettes?",
+    "section": "Other Tobacco Use",
+    "question": "Currently, when you smoke cigarettes, do you usually smoke menthol cigarettes?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "MENTECIG",
+    "label": "Do you usually use menthol e-cigarettes?",
+    "section": "Other Tobacco Use",
+    "question": "Currently, when you use e-cigarettes, do you usually use menthol e-cigarettes?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "HEATTBCO",
+    "label": "Have you heard of heated tobacco products?",
+    "section": "Other Tobacco Use",
+    "question": "Before today, have you heard of heated tobacco products?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "FIREARM5",
+    "label": "Any Firearms in Home",
+    "section": "Firearm Safety",
+    "question": "Are any firearms now kept in or around your home?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to Next Module",
+      "7": "Don’t know/Not Sure—Go to Next Module",
+      "9": "Refused—Go to Next Module",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "GUNLOAD",
+    "label": "Any Firearms Loaded",
+    "section": "Firearm Safety",
+    "question": "Are any of these firearms now loaded?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to Next Module",
+      "7": "Don’t know/Not sure—Go to Next Module",
+      "9": "Refused—Go to Next Module",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "LOADULK2",
+    "label": "Any Loaded Firearms Also Unlocked",
+    "section": "Firearm Safety",
+    "question": "Are any of these loaded firearms also unlocked?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "HOMBPCHK",
+    "label": "Told check blood pressure at home",
+    "section": "Home/ Self-measured Blood Pressure",
+    "question": "Has your doctor nurse or other health professional recommended you check your blood pressure outside of the oﬃce or at home?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "HOMRGCHK",
+    "label": "Regularly check blood pressure at home",
+    "section": "Home/ Self-measured Blood Pressure",
+    "question": "Do you regularly check your blood pressure outside of your healthcare professional’s oﬃce or at home?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to Next Module",
+      "7": "Don’t know/Not Sure—Go to Next Module",
+      "9": "Refused—Go to Next Module",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "WHEREBP",
+    "label": "Where do you get blood pressure taken",
+    "section": "Home/ Self-measured Blood Pressure",
+    "question": "Do you take it mostly at home or on a machine at a pharmacy, grocery or similar location?",
+    "prologue": "",
+    "value_labels": {
+      "1": "At home",
+      "2": "On a machine at a pharmacy, grocery or similar location",
+      "3": "Do not check it",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SHAREBP",
+    "label": "How do you share your blood pressure numbers",
+    "section": "Home/ Self-measured Blood Pressure",
+    "question": "How do you share your blood pressure numbers that you collected with your health professional? Is it mostly by telephone, other methods such as emails, internet portal or fax, or in person?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Telephone",
+      "2": "Other methods such as email, internet portal, or fax",
+      "3": "In person",
+      "4": "Do not share information",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "WTCHSALT",
+    "label": "Watching Sodium or Salt Intake",
+    "section": "Sodium or Salt-Related Behavior",
+    "question": "Are you currently watching or reducing your sodium or salt intake?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "DRADVISE",
+    "label": "Doctor Advised Reduced Sodium/Salt Intake",
+    "section": "Sodium or Salt-Related Behavior",
+    "question": "Has a doctor or other health professional ever advised you to reduce sodium or salt intake?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SOMALE",
+    "label": "Sexual orientation",
+    "section": "Sexual Orientation",
+    "question": "Which of the following best represents how you think of yourself?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Gay",
+      "2": "Straight, that is, not gay",
+      "3": "Bisexual",
+      "4": "Something else",
+      "7": "I don´t know the answer",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SOFEMALE",
+    "label": "Sexual orientation",
+    "section": "Sexual Orientation",
+    "question": "Which of the following best represents how you think of yourself?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Lesbian or Gay",
+      "2": "Straight, that is, not gay",
+      "3": "Bisexual",
+      "4": "Something else",
+      "7": "I don´t know the answer",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "MARIJAN1",
+    "label": "During the past 30 days, on how many days did you use marijuana or cannabis?",
+    "section": "Marijuana Use",
+    "question": "During the past 30 days, on how many days did you use marijuana or cannabis?",
+    "prologue": "",
+    "value_labels": {
+      "1 - 30": "Number of Days",
+      "88": "None—Go to next module",
+      "77": "Don’t know/Not Sure—Go to next module",
+      "99": "Refused—Go to next module",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "MARJSMOK",
+    "label": "Did you smoke marijuana or cannabis?",
+    "section": "Marijuana Use",
+    "question": "During the past 30 days, did you smoke it (for example, in a joint, bong, pipe, or blunt)?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "MARJEAT",
+    "label": "Did you eat marijuana or cannabis?",
+    "section": "Marijuana Use",
+    "question": "Did you eat it or drink it (for example, in brownies, cakes, cookies, or candy, or in tea, cola, or alcohol)?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "MARJVAPE",
+    "label": "Did you vape marijuana or cannabis?",
+    "section": "Marijuana Use",
+    "question": "Did you vaporize it (for example, in an e-cigarette-like vaporizer or another vaporizing device)",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "MARJDAB",
+    "label": "Did you dab marijuana or cannabis?",
+    "section": "Marijuana Use",
+    "question": "Did you dab it (for example, using a dabbing rig, knife, or dab pen)?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "MARJOTHR",
+    "label": "Did you use marijuana or cannabis some other way?",
+    "section": "Marijuana Use",
+    "question": "Did you use it in some other way?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "USEMRJN4",
+    "label": "During the past 30 days, how did you primarily use marijuana?",
+    "section": "Marijuana Use",
+    "question": "During the past 30 days, which one of the following ways did you use marijuana the most often? Did you usually…  [Please select one. Did you…]",
+    "prologue": "",
+    "value_labels": {
+      "1": "Smoke it (for example, in a joint, bong, pipe, or blunt)",
+      "2": "Eat it or drink it (for example, in brownies, cakes, cookies, or candy, or in tea, cola, or alcohol)",
+      "3": "Vaporize it (for example, in an e-cigarette-like vaporizer or another vaporizing device)",
+      "4": "Dab it (for example, using a dabbing rig, knife, or dab pen)",
+      "5": "Use it some other way",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ACEDEPRS",
+    "label": "Live With Anyone Depressed, Mentally Ill, Or Suicidal?",
+    "section": "Adverse Childhood Experiences",
+    "question": "Did you live with anyone who was depressed, mentally ill, or suicidal?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ACEDRINK",
+    "label": "Live With a Problem Drinker/Alcoholic?",
+    "section": "Adverse Childhood Experiences",
+    "question": "Did you live with anyone who was a problem drinker or alcoholic?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ACEDRUGS",
+    "label": "Live With Anyone Who Used Illegal Drugs or Abused Prescriptions?",
+    "section": "Adverse Childhood Experiences",
+    "question": "Did you live with anyone who used illegal street drugs or who abused prescription medications?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ACEPRISN",
+    "label": "Live With Anyone Who Served Time in Prison or Jail?",
+    "section": "Adverse Childhood Experiences",
+    "question": "Did you live with anyone who served time or was sentenced to serve time in a prison, jail, or other correctional facility?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ACEDIVRC",
+    "label": "Were Your Parents Divorced/Separated?",
+    "section": "Adverse Childhood Experiences",
+    "question": "Were your parents separated or divorced?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "8": "Parents not married",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ACEPUNCH",
+    "label": "How Often Did Your Parents Beat Each Other Up?",
+    "section": "Adverse Childhood Experiences",
+    "question": "How often did your parents or adults in your home ever slap, hit, kick, punch or beat each other up? Was it—",
+    "prologue": "",
+    "value_labels": {
+      "1": "Never",
+      "2": "Once",
+      "3": "More than once",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ACEHURT1",
+    "label": "How Often Did A Parent Physically Hurt You In Any Way?",
+    "section": "Adverse Childhood Experiences",
+    "question": "Not including spanking, (before age 18), how often did a parent or adult in your home ever hit, beat, kick, or physically hurt you in any way? Was it—",
+    "prologue": "",
+    "value_labels": {
+      "1": "Never",
+      "2": "Once",
+      "3": "More than once",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ACESWEAR",
+    "label": "How Often Did A Parent Swear At You?",
+    "section": "Adverse Childhood Experiences",
+    "question": "How often did a parent or adult in your home ever swear at you, insult you, or put you down? Was it—",
+    "prologue": "",
+    "value_labels": {
+      "1": "Never",
+      "2": "Once",
+      "3": "More than once",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ACETOUCH",
+    "label": "How Often Did Anyone Ever Touch You Sexually?",
+    "section": "Adverse Childhood Experiences",
+    "question": "How often did anyone at least 5 years older than you or an adult, ever touch you sexually? Was it—",
+    "prologue": "",
+    "value_labels": {
+      "1": "Never",
+      "2": "Once",
+      "3": "More than once",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ACETTHEM",
+    "label": "How Often Did Anyone Make You Touch Them Sexually?",
+    "section": "Adverse Childhood Experiences",
+    "question": "How often did anyone at least 5 years older than you or an adult, try to make you touch them sexually? Was it —",
+    "prologue": "",
+    "value_labels": {
+      "1": "Never",
+      "2": "Once",
+      "3": "More than once",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ACEHVSEX",
+    "label": "How Often Did Anyone Ever Force You to Have Sex?",
+    "section": "Adverse Childhood Experiences",
+    "question": "How often did anyone at least 5 years older than you or an adult, force you to have sex? Was it—",
+    "prologue": "",
+    "value_labels": {
+      "1": "Never",
+      "2": "Once",
+      "3": "More than once",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ACEADSAF",
+    "label": "Did an adult make you feel safe and protected",
+    "section": "Adverse Childhood Experiences",
+    "question": "For how much of your childhood was there an adult in your household who made you feel safe and protected? Would you say never, a little of the time, some of the time, most of the time, or all of the time?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Never",
+      "2": "A little of the time",
+      "3": "Some of the time",
+      "4": "Most of the time",
+      "5": "All of the time",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "ACEADNED",
+    "label": "Did an adult make sure basic needs were met",
+    "section": "Adverse Childhood Experiences",
+    "question": "For how much of your childhood was there an adult in your household who tried hard to make sure your basic needs were met? Would you say never, a little of the time, some of the time, most of the time, or all of the time?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Never",
+      "2": "A little of the time",
+      "3": "Some of the time",
+      "4": "Most of the time",
+      "5": "All of the time",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "HADSEX",
+    "label": "Have you had sexual intercourse?",
+    "section": "Family Planning",
+    "question": "In the past 12 months, did you have sexual intercourse?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to next module",
+      "7": "Don’t know/Not Sure—Go to next module",
+      "9": "Refused—Go to next module",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "PFPPRVN4",
+    "label": "Did you do anything to keep from getting pregnant?",
+    "section": "Family Planning",
+    "question": "The last time you had sexual intercourse, did you or your partner do anything to keep you from getting pregnant?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to Module 19.04 NOBCUSE9",
+      "7": "Don’t know/Not Sure—Go to next module",
+      "9": "Refused—Go to next module",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "TYPCNT10",
+    "label": "What did you do to keep you from getting pregnant?",
+    "section": "Family Planning",
+    "question": "The last time you had sexual intercourse, what did you or your partner do to keep you from getting pregnant?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Female sterilization (Tubal ligation, Essure, or Adiana)—Go to next module",
+      "2": "Male sterilization (vasectomy)—Go to next module",
+      "3": "Contraceptive implant (Implanon, Nexplanon)—Go to next module",
+      "4": "Intrauterine device or IUD (Mirena, Liletta, Skyla, Kyleena, Levonorgestrel IUD, ParaGard, copper IUD)—Go to next module",
+      "5": "Shots (Depo-Provera)—Go to next module",
+      "6": "Prescription birth control pills, Contraceptive Ring (NuvaRing, ElyRyng, Annovera), Contraceptive patch (Ortho Evra, Xulane, Twirla, Zafemy)—Go to next module",
+      "7": "Over the counter birth control pills (Opill)—Go to next module",
+      "8": "Condoms (male or female)—Go to next module",
+      "9": "Diaphragm, vaginal gel (Phexxi), cervical cap, sponge, foam, jelly, film, or cream—Go to next module",
+      "10": "Had sex at a time when less likely to get pregnant (rhythm method, natural family planning, apps for contraception)—Go to next module",
+      "11": "Withdrawal or pulling out—Go to next module",
+      "12": "Emergency contraception or the morning after pill (such as Plan B or ella)—Go to next module",
+      "13": "Other method—Go to next module",
+      "77": "Don’t know/Not sure—Go to next module",
+      "99": "Refused—Go to next module",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "NOBCUSE9",
+    "label": "What was main reason for not doing anything to keep you from getting pregnant?",
+    "section": "Family Planning",
+    "question": "What was your main reason for not doing anything to prevent pregnancy the last time you had sexual intercourse?",
+    "prologue": "",
+    "value_labels": {
+      "1": "You didn´t think you were going to have sex/no regular partner",
+      "2": "You just didn´t think about it",
+      "3": "You wanted a pregnancy",
+      "4": "You didn´t care if you got pregnant",
+      "5": "You or your partner didn´t want to use birth control (side effects, don´t like birth control)",
+      "6": "You had trouble getting or paying for birth control",
+      "8": "Didn´t think you or your partner could get pregnant (infertile or too old)",
+      "9": "You were using withdrawal or ´pulling out´",
+      "10": "You had your tubes tied (sterilization)",
+      "11": "Your partner had a vasectomy (sterilization)",
+      "12": "You were breast-feeding or you just had a baby",
+      "14": "Other reasons",
+      "77": "Don’t know/Not sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "HPVADVC4",
+    "label": "Have you ever had an H.P.V. vaccination?",
+    "section": "HPV - Vaccination",
+    "question": "Have you ever had an H.P.V. vaccination?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to Next Module",
+      "3": "Doctor refused when asked—Go to Next Module",
+      "7": "Don’t know/Not Sure—Go to Next Module",
+      "9": "Refused—Go to Next Module",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "HPVADSHT",
+    "label": "How many HPV shots did you receive?",
+    "section": "HPV - Vaccination",
+    "question": "How many HPV shots did you receive?",
+    "prologue": "",
+    "value_labels": {
+      "1 - 2": "Number of shots",
+      "3": "All shots",
+      "77": "Don’t know/Not Sure",
+      "99": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SHINGLE2",
+    "label": "Have you ever had the shingles or zoster vaccine?",
+    "section": "Shingles Vaccination",
+    "question": "Have you ever had the shingles or zoster vaccine?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "COVIDVA1",
+    "label": "Received at least one COVID-19 vaccination",
+    "section": "COVID Vaccination",
+    "question": "Have you received at least one dose of a  COVID-19 vaccination?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to Next Module",
+      "7": "Don’t know/Not sure—Go to Next Module",
+      "9": "Refused—Go to Next Module",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "COVIDWHN",
+    "label": "Month/Year of most recent COVID-19 vaccination",
+    "section": "COVID Vaccination",
+    "question": "During what month and year did you receive your most recent COVID-19 vaccine?",
+    "prologue": "",
+    "value_labels": {
+      "772020 - 77202": "Unknown month and known year",
+      "777777": "Don’t know/Not sure",
+      "999999": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "LSATISFY",
+    "label": "Satisfaction with life",
+    "section": "Social Determinants",
+    "question": "In general, how satisfied are you with your life? Are you..",
+    "prologue": "",
+    "value_labels": {
+      "1": "Very satisfied",
+      "2": "Satisfied",
+      "3": "Dissatisfied",
+      "4": "Very dissatisfied",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "EMTSUPRT",
+    "label": "How often get emotional support needed",
+    "section": "Social Determinants",
+    "question": "How often do you get the social and emotional support you need? ? Is that…",
+    "prologue": "",
+    "value_labels": {
+      "1": "Always",
+      "2": "Usually",
+      "3": "Sometimes",
+      "4": "Rarely",
+      "5": "Never",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SDLONELY",
+    "label": "How often do you feel lonely?",
+    "section": "Social Determinants",
+    "question": "How often do you feel lonely?  Is it…",
+    "prologue": "",
+    "value_labels": {
+      "1": "Always",
+      "2": "Usually",
+      "3": "Sometimes",
+      "4": "Rarely",
+      "5": "Never",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SDHEMPLY",
+    "label": "Have you lost employment or had hours reduced?",
+    "section": "Social Determinants",
+    "question": "In the past 12 months have you lost employment or had hours reduced?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "FOODSTMP",
+    "label": "During the past 12 months have you received food stamps",
+    "section": "Social Determinants",
+    "question": "During the past 12 months, have you received food stamps, also called SNAP, the Supplemental Nutrition Assistance Program on an EBT card?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SDHFOOD1",
+    "label": "How often did the food that you bought not last, and you didn’t have money to get more?",
+    "section": "Social Determinants",
+    "question": "During the past 12 months how often did the food that you bought not last, and you didn’t have money to get more? Was that…",
+    "prologue": "",
+    "value_labels": {
+      "1": "Always",
+      "2": "Usually",
+      "3": "Sometimes",
+      "4": "Rarely",
+      "5": "Never",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SDHBILLS",
+    "label": "Were you not able to pay your bills?",
+    "section": "Social Determinants",
+    "question": "During the last 12 months, was there a time when you were not able to pay your mortgage, rent or utility bills?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SDHUTILS",
+    "label": "Were you not able to pay utility bills or threatened to lose service?",
+    "section": "Social Determinants",
+    "question": "During the last 12 months was there a time when an electric, gas, oil, or water company threatened to shut oﬀ services?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "SDHTRNSP",
+    "label": "Has a lack of reliable transportation kept you from appointments, meetings, work, or getting things needed",
+    "section": "Social Determinants",
+    "question": "During the past 12 months has a lack of reliable transportation kept you from medical appointments, meetings, work, or from getting things needed for daily living?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "HOWSAFE1",
+    "label": "Neighborhood Safe From Crime",
+    "section": "Social Determinants",
+    "question": "How safe from crime do you consider your neighborhood to be? Would you say…",
+    "prologue": "",
+    "value_labels": {
+      "1": "Extremely safe",
+      "2": "Safe",
+      "3": "Unsafe",
+      "4": "Extremely unsafe",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "RCSBORG1",
+    "label": "Sex of child",
+    "section": "Random Child Selection",
+    "question": "Is the child a boy or a girl?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Boy",
+      "2": "Girl",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "RCSRLTN2",
+    "label": "Relationship to child",
+    "section": "Random Child Selection",
+    "question": "How are you related to the child? Are you a--",
+    "prologue": "",
+    "value_labels": {
+      "1": "Parent (include biologic, step, or adoptive parent)",
+      "2": "Grandparent",
+      "3": "Foster parent or guardian",
+      "4": "Sibling (include biologic, step, and adoptive sibling)",
+      "5": "Other relative",
+      "6": "Not related in any way",
+      "7": "Don’t know/Not sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CASTHDX2",
+    "label": "Hlth pro ever said child has asthma",
+    "section": "Childhood Asthma Prevalence",
+    "question": "Has a doctor, nurse or other health professional EVER said that the child has asthma?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No—Go to next module",
+      "7": "Don’t know/Not Sure—Go to next module",
+      "9": "Refused—Go to next module",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CASTHNO2",
+    "label": "Child still have asthma?",
+    "section": "Childhood Asthma Prevalence",
+    "question": "Does the child still have asthma?",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "QSTVER",
+    "label": "Questionnaire Version Identifier",
+    "section": "Questionnaire Version",
+    "question": "Questionnaire Version Identifier",
+    "prologue": "",
+    "value_labels": {
+      "10": "Landline single questionnaire",
+      "11": "Landline multiple questionnaire version 1",
+      "12": "Landline multiple questionnaire version 2",
+      "13": "Landline multiple questionnaire version 3",
+      "20": "Cell Phone single questionnaire",
+      "21": "Cell Phone multiple questionnaire version 1",
+      "22": "Cell Phone multiple questionnaire version 2",
+      "23": "Cell Phone multiple questionnaire version 3"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "QSTLANG",
+    "label": "Language identifier",
+    "section": "Questionnaire Language",
+    "question": "Language identifier",
+    "prologue": "",
+    "value_labels": {
+      "1": "English",
+      "2": "Spanish"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_METSTAT",
+    "label": "Metropolitan Status",
+    "section": "Urban Rural",
+    "question": "Metropolitan Status",
+    "prologue": "",
+    "value_labels": {
+      "1": "Metropolitan counties (_URBNRRL = 1,2,3,4)",
+      "2": "Nonmetropolitan counties (_URBNRRL = 5,6)",
+      "BLANK": "Not defined or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_URBSTAT",
+    "label": "Urban/Rural Status",
+    "section": "Urban Rural",
+    "question": "Urban/Rural Status",
+    "prologue": "",
+    "value_labels": {
+      "1": "Urban counties (_URBNRRL = 1,2,3,4,5)",
+      "2": "Rural counties (_URBNRRL = 6)",
+      "BLANK": "Not defined or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "MSCODE",
+    "label": "Metropolitan Status Code",
+    "section": "Weighting Variables",
+    "question": "Metropolitan Status Code",
+    "prologue": "",
+    "value_labels": {
+      "1": "In the center city of an MSA",
+      "3": "Inside a suburban county of the MSA",
+      "5": "Not in an MSA",
+      "BLANK": "GU, PR, VI, or cell phone"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_STSTR",
+    "label": "Sample Design Stratification Variable",
+    "section": "Weighting Variables",
+    "question": "Sample Design Stratification Variable  (Prior to 2011:  _STSTR is a five digit number that combines the values for _STATE (first two characters), _GEOSTR (third and fourth character), and _DENSTR2 (final character).)",
+    "prologue": "",
+    "value_labels": {},
+    "year": 2025
+  },
+  {
+    "variable": "_STRWT",
+    "label": "Stratum weight",
+    "section": "Weighting Variables",
+    "question": "Stratum weight (Number of records in a stratum (NRECSTR) divided by the number of records selected (NRECSEL).)",
+    "prologue": "",
+    "value_labels": {},
+    "year": 2025
+  },
+  {
+    "variable": "_RAWRAKE",
+    "label": "Raw weighting factor used in raking",
+    "section": "Weighting Variables",
+    "question": "Raw weighting factor used in raking  (Number of adults in the household (NUMADULT, maximum of 5) divided by the imputed number of phones (_IMPNPH, maximum of 3).)",
+    "prologue": "",
+    "value_labels": {},
+    "year": 2025
+  },
+  {
+    "variable": "_WT2RAKE",
+    "label": "Design weight use in raking",
+    "section": "Weighting Variables",
+    "question": "Design weight used in raking  (Stratum weight (_STRWT) multiplied by the raw weighting factor (_RAWRAKE).)",
+    "prologue": "",
+    "value_labels": {},
+    "year": 2025
+  },
+  {
+    "variable": "_IMPRACE",
+    "label": "Imputed race/ethnicity value",
+    "section": "Weighting Variables",
+    "question": "Imputed race/ethnicity value (This value is the reported race/ethnicity or an imputed race/ethnicity, if the respondent refused to give a race/ethnicity. The value of the imputed race/ethnicity will be the most common race/ethnicity response for that region of the state)",
+    "prologue": "",
+    "value_labels": {
+      "1": "White, Non-Hispanic",
+      "2": "Black, Non-Hispanic",
+      "3": "Asian, Non-Hispanic",
+      "4": "American Indian/Alaskan Native, Non-Hispanic",
+      "5": "Hispanic",
+      "6": "Other race, Non-Hispanic"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_CHISPNC",
+    "label": "Child Hispanic, Latino/a, or Spanish origin calculated variable",
+    "section": "Child Demographic Variables",
+    "question": "Child Hispanic, Latino/a, or Spanish origin calculated variable",
+    "prologue": "",
+    "value_labels": {
+      "1": "Child of Hispanic, Latino/a, or Spanish origin",
+      "2": "Child not of Hispanic, Latino/a, or Spanish origin",
+      "9": "Don’t know/Not Sure/Refused/Missing",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_CRACE1",
+    "label": "Child Non-Hispanic Race including Multiracial",
+    "section": "Child Demographic Variables",
+    "question": "Child multiracial race categorization",
+    "prologue": "",
+    "value_labels": {
+      "1": "White only",
+      "2": "Black or African American only",
+      "3": "American Indian or Alaskan Native only",
+      "4": "Asian Only",
+      "5": "Native Hawaiian or other Pacific Islander only",
+      "6": "Other race only",
+      "7": "Multiracial",
+      "77": "Don’t know/Not sure",
+      "99": "Refused",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "CAGEG",
+    "label": "Four level child age",
+    "section": "Child Weighting Variables",
+    "question": "Four level child age",
+    "prologue": "",
+    "value_labels": {
+      "1": "0 months to < 5 years of age",
+      "2": "5 to < 10 years of age",
+      "3": "10 to < 15 years of age",
+      "4": "15 to < 18 years of age",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_CLLCPWT",
+    "label": "Final child weight: Land-line and Cell-Phone data",
+    "section": "Child Weighting Variables",
+    "question": "Final child weight: Land-line and Cell-Phone data  (Raking derived weight)",
+    "prologue": "",
+    "value_labels": {},
+    "year": 2025
+  },
+  {
+    "variable": "_DUALUSE",
+    "label": "Dual Phone Use Categories",
+    "section": "Weighting Variables",
+    "question": "Dual Phone Use Categories",
+    "prologue": "",
+    "value_labels": {
+      "1": "Landline frame with a cell phone",
+      "2": "Cell phone frame with a landline",
+      "9": "No Dual Phone Use"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_DUALCOR",
+    "label": "Dual Phone Use Correction Factor",
+    "section": "Weighting Variables",
+    "question": "Dual phone use correction factor",
+    "prologue": "",
+    "value_labels": {},
+    "year": 2025
+  },
+  {
+    "variable": "_LLCPWT2",
+    "label": "Truncated design weight used in adult combined land line and cell phone raking",
+    "section": "Weighting Variables",
+    "question": "Truncated design weight used in adult combined land line and cell phone raking",
+    "prologue": "",
+    "value_labels": {},
+    "year": 2025
+  },
+  {
+    "variable": "_LLCPWT",
+    "label": "Final weight: Land-line and cell-phone data",
+    "section": "Weighting Variables",
+    "question": "Final weight assigned to each  respondent: Land-line and cell-phone data (Raking derived weight)",
+    "prologue": "",
+    "value_labels": {},
+    "year": 2025
+  },
+  {
+    "variable": "_RFHLTH",
+    "label": "Adults with good or better health",
+    "section": "Calculated Variables",
+    "question": "Adults with good or better health",
+    "prologue": "",
+    "value_labels": {
+      "1": "Good or Better Health",
+      "2": "Fair or Poor Health",
+      "9": "Don’t know/Not Sure Or Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_PHYS14D",
+    "label": "Computed Physical Health Status",
+    "section": "Calculated Variables",
+    "question": "3 level not good physical health status: 0 days, 1-13 days, 14-30 days",
+    "prologue": "",
+    "value_labels": {
+      "1": "Zero days when physical health not good",
+      "2": "1-13 days when physical health not good",
+      "3": "14+ days when physical health not good",
+      "9": "Don’t know/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_MENT14D",
+    "label": "Computed Mental Health Status",
+    "section": "Calculated Variables",
+    "question": "3 level not good mental health status: 0 days, 1-13 days, 14-30 days",
+    "prologue": "",
+    "value_labels": {
+      "1": "Zero days when mental health not good",
+      "2": "1-13 days when mental health not good",
+      "3": "14+ days when mental health not good",
+      "9": "Don’t know/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_HLTHPL2",
+    "label": "Have any health insurance",
+    "section": "Calculated Variables",
+    "question": "Adults who had some form of health insurance",
+    "prologue": "",
+    "value_labels": {
+      "1": "Have some form of insurance",
+      "2": "Do not have some form of health insurance",
+      "9": "Don´t know, refused or missing insurance response"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_HCVU654",
+    "label": "Respondents aged 18-64 with health insurance",
+    "section": "Calculated Variables",
+    "question": "Respondents aged 18-64 who have any form of health insurance",
+    "prologue": "",
+    "value_labels": {
+      "1": "Have some form of health insurance",
+      "2": "Do not have any form of health insurance",
+      "9": "Don’t know/Not Sure, Refused or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_TOTINDA",
+    "label": "Leisure Time Physical Activity Calculated Variable",
+    "section": "Calculated Variables",
+    "question": "Adults who reported doing physical activity or exercise during the past 30 days other than their regular job",
+    "prologue": "",
+    "value_labels": {
+      "1": "Had physical activity or exercise",
+      "2": "No physical activity or exercise in last 30 days",
+      "9": "Don’t know/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_RFHYPE6",
+    "label": "High Blood Pressure Calculated Variable",
+    "section": "Calculated Variables",
+    "question": "Adults who have been told they have high blood pressure by a doctor, nurse, or other health professional",
+    "prologue": "",
+    "value_labels": {
+      "1": "No",
+      "2": "Yes",
+      "9": "Don’t know/Not Sure/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_CHOLCH3",
+    "label": "Cholesterol Checked Calculated Variable",
+    "section": "Calculated Variables",
+    "question": "Cholesterol check within past five years",
+    "prologue": "",
+    "value_labels": {
+      "1": "Had cholesterol checked in past 5 years",
+      "2": "Did not have cholesterol checked in past 5 years",
+      "3": "Have never had cholesterol checked",
+      "9": "Don’t know/Not Sure Or Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_RFCHOL3",
+    "label": "High Cholesterol Calculated Variable",
+    "section": "Calculated Variables",
+    "question": "Adults who have had their cholesterol checked and have been told by a doctor, nurse, or other health professional that it was high",
+    "prologue": "",
+    "value_labels": {
+      "1": "No",
+      "2": "Yes",
+      "9": "Don’t know/Not Sure Or Refused/Missing",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_MICHD",
+    "label": "Ever had CHD or MI",
+    "section": "Calculated Variables",
+    "question": "Respondents that have ever reported having coronary heart disease (CHD) or myocardial infarction (MI)",
+    "prologue": "",
+    "value_labels": {
+      "1": "Reported having MI or CHD",
+      "2": "Did not report having MI or CHD",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_LTASTH1",
+    "label": "Lifetime Asthma Calculated Variable",
+    "section": "Calculated Variables",
+    "question": "Adults who have ever been told they have asthma",
+    "prologue": "",
+    "value_labels": {
+      "1": "No",
+      "2": "Yes",
+      "9": "Don’t know/Not Sure Or Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_CASTHM1",
+    "label": "Current Asthma Calculated Variable",
+    "section": "Calculated Variables",
+    "question": "Adults who have been told they currently have asthma",
+    "prologue": "",
+    "value_labels": {
+      "1": "No",
+      "2": "Yes",
+      "9": "Don’t know/Not Sure Or Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_ASTHMS1",
+    "label": "Computed Asthma Status",
+    "section": "Calculated Variables",
+    "question": "Computed asthma status",
+    "prologue": "",
+    "value_labels": {
+      "1": "Current",
+      "2": "Former",
+      "3": "Never",
+      "9": "Don’t know/Not Sure Or Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_DRDXAR2",
+    "label": "Respondents diagnosed with arthritis",
+    "section": "Calculated Variables",
+    "question": "Respondents who have had a doctor diagnose them as having some form of arthritis",
+    "prologue": "",
+    "value_labels": {
+      "1": "Diagnosed with arthritis",
+      "2": "Not diagnosed with arthritis",
+      "BLANK": "Don´t know/Not Sure/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_MRACE1",
+    "label": "Calculated non-Hispanic Race including multiracial",
+    "section": "Calculated Race Variables",
+    "question": "Calculated multiracial race categorization",
+    "prologue": "",
+    "value_labels": {
+      "1": "White only",
+      "2": "Black or African American only",
+      "3": "American Indian or Alaskan Native only",
+      "4": "Asian Only",
+      "5": "Native Hawaiian or other Pacific Islander only",
+      "6": "Other race only",
+      "7": "Multiracial",
+      "77": "Don’t know/Not sure",
+      "99": "Refused",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_HISPANC",
+    "label": "Hispanic, Latino/a, or Spanish origin calculated variable",
+    "section": "Calculated Race Variables",
+    "question": "Hispanic, Latino/a, or Spanish origin calculated variable",
+    "prologue": "",
+    "value_labels": {
+      "1": "Hispanic, Latino/a, or Spanish origin",
+      "2": "Not of Hispanic, Latino/a, or Spanish origin",
+      "9": "Don´t Know, Refused or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_RACE",
+    "label": "Computed Race-Ethnicity grouping",
+    "section": "Calculated Race Variables",
+    "question": "Race/ethnicity categories",
+    "prologue": "",
+    "value_labels": {
+      "1": "White only, non-Hispanic",
+      "2": "Black only, non-Hispanic",
+      "3": "American Indian or Alaskan Native only, Non-Hispanic",
+      "4": "Asian only, non-Hispanic",
+      "5": "Native Hawaiian or other Pacific Islander only, Non-Hispanic",
+      "6": "Other race only, non-Hispanic",
+      "7": "Multiracial, non-Hispanic",
+      "8": "Hispanic",
+      "9": "Don’t know/Not sure/Refused",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_RACEG21",
+    "label": "Create Computed Non-Hispanic Whites/All Others Race Categories Race/Ethnic Group Codes Used In Post-Stratification Variable",
+    "section": "Calculated Race Variables",
+    "question": "White non-Hispanic race group",
+    "prologue": "",
+    "value_labels": {
+      "1": "Non-Hispanic White",
+      "2": "Non-White or Hispanic",
+      "9": "Don’t know/Not sure/Refused",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_RACEGR3",
+    "label": "Computed Five level race/ethnicity category.",
+    "section": "Calculated Race Variables",
+    "question": "Five-level race/ethnicity category",
+    "prologue": "",
+    "value_labels": {
+      "1": "White only, Non-Hispanic",
+      "2": "Black only, Non-Hispanic",
+      "3": "Other race only, Non-Hispanic",
+      "4": "Multiracial, Non-Hispanic",
+      "5": "Hispanic",
+      "9": "Don’t know/Not sure/Refused",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_RACEPRV",
+    "label": "Computed race groups used for internet prevalence tables",
+    "section": "Calculated Race Variables",
+    "question": "Computed race groups used for internet prevalence tables",
+    "prologue": "",
+    "value_labels": {
+      "1": "White only, non-Hispanic",
+      "2": "Black only, non-Hispanic",
+      "3": "American Indian or Alaskan Native only, Non-Hispanic",
+      "4": "Asian only, non-Hispanic",
+      "5": "Native Hawaiian or other Pacific Islander only, Non-Hispanic",
+      "6": "Other race only, non-Hispanic",
+      "7": "Multiracial, non-Hispanic",
+      "8": "Hispanic",
+      "BLANK": "Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_SEX",
+    "label": "Calculated sex variable",
+    "section": "Calculated Variables",
+    "question": "Calculated sex variable",
+    "prologue": "",
+    "value_labels": {
+      "1": "Male",
+      "2": "Female"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_AGEG5YR",
+    "label": "Reported age in five-year age categories calculated variable",
+    "section": "Calculated Variables",
+    "question": "Fourteen-level age category",
+    "prologue": "",
+    "value_labels": {
+      "1": "Age 18 to 24",
+      "2": "Age 25 to 29",
+      "3": "Age 30 to 34",
+      "4": "Age 35 to 39",
+      "5": "Age 40 to 44",
+      "6": "Age 45 to 49",
+      "7": "Age 50 to 54",
+      "8": "Age 55 to 59",
+      "9": "Age 60 to 64",
+      "10": "Age 65 to 69",
+      "11": "Age 70 to 74",
+      "12": "Age 75 to 79",
+      "13": "Age 80 or older",
+      "14": "Don’t know/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_AGE65YR",
+    "label": "Reported age in two age groups calculated variable",
+    "section": "Calculated Variables",
+    "question": "Two-level age category",
+    "prologue": "",
+    "value_labels": {
+      "1": "Age 18 to 64",
+      "2": "Age 65 or older",
+      "3": "Don’t know/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_AGE80",
+    "label": "Imputed Age value collapsed above 80",
+    "section": "Calculated Variables",
+    "question": "Imputed Age value collapsed above 80",
+    "prologue": "",
+    "value_labels": {
+      "18 - 24": "Imputed Age 18 to 24",
+      "25 - 29": "Imputed Age 25 to 29",
+      "30 - 34": "Imputed Age 30 to 34",
+      "35 - 39": "Imputed Age 35 to 39",
+      "40 - 44": "Imputed Age 40 to 44",
+      "45 - 49": "Imputed Age 45 to 49",
+      "50 - 54": "Imputed Age 50 to 54",
+      "55 - 59": "Imputed Age 55 to 59",
+      "60 - 64": "Imputed Age 60 to 64",
+      "65 - 69": "Imputed Age 65 to 69",
+      "70 - 74": "Imputed Age 70 to 74",
+      "75 - 79": "Imputed Age 75 to 79",
+      "80 - 99": "Imputed Age 80 or older"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_AGE_G",
+    "label": "Imputed age in six groups",
+    "section": "Calculated Variables",
+    "question": "Six-level imputed age category",
+    "prologue": "",
+    "value_labels": {
+      "1": "Age 18 to 24",
+      "2": "Age 25 to 34",
+      "3": "Age 35 to 44",
+      "4": "Age 45 to 54",
+      "5": "Age 55 to 64",
+      "6": "Age 65 or older"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "HTIN4",
+    "label": "Computed Height in Inches",
+    "section": "Calculated Variables",
+    "question": "Reported height in inches",
+    "prologue": "",
+    "value_labels": {
+      "36 - 95": "Height in inches",
+      "BLANK": "Don’t know/Refused/Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "HTM4",
+    "label": "Computed Height in Meters",
+    "section": "Calculated Variables",
+    "question": "Reported height in meters",
+    "prologue": "",
+    "value_labels": {
+      "91 - 244": "Height in meters [2 implied decimal places]",
+      "BLANK": "Don’t know/Refused/Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "WTKG3",
+    "label": "Computed Weight in Kilograms",
+    "section": "Calculated Variables",
+    "question": "Reported weight in kilograms",
+    "prologue": "",
+    "value_labels": {
+      "2300 - 29500": "Weight in kilograms [2 implied decimal places]",
+      "BLANK": "Don’t know/Refused/Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_BMI5",
+    "label": "Computed body mass index",
+    "section": "Calculated Variables",
+    "question": "Body Mass Index (BMI)",
+    "prologue": "",
+    "value_labels": {
+      "1 - 9999": "1 or greater",
+      "BLANK": "Don’t know/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_BMI5CAT",
+    "label": "Computed body mass index categories",
+    "section": "Calculated Variables",
+    "question": "Four-categories of Body Mass Index (BMI)",
+    "prologue": "",
+    "value_labels": {
+      "1": "Underweight",
+      "2": "Normal Weight",
+      "3": "Overweight",
+      "4": "Obese",
+      "BLANK": "Don’t know/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_RFBMI5",
+    "label": "Overweight or obese calculated variable",
+    "section": "Calculated Variables",
+    "question": "Adults who have a body mass index greater than 25.00 (Overweight or Obese)",
+    "prologue": "",
+    "value_labels": {
+      "1": "No",
+      "2": "Yes",
+      "9": "Don’t know/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_CHLDCNT",
+    "label": "Computed number of children in household",
+    "section": "Calculated Variables",
+    "question": "Number of children in household",
+    "prologue": "",
+    "value_labels": {
+      "1": "No children in household",
+      "2": "One child in household",
+      "3": "Two children in household",
+      "4": "Three children in household",
+      "5": "Four children in household",
+      "6": "Five or more children in household",
+      "9": "Don’t know/Not sure/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_EDUCAG",
+    "label": "Computed level of education completed categories",
+    "section": "Calculated Variables",
+    "question": "Level of education completed",
+    "prologue": "",
+    "value_labels": {
+      "1": "Did not graduate High School",
+      "2": "Graduated High School",
+      "3": "Attended College or Technical School",
+      "4": "Graduated from College or Technical School",
+      "9": "Don’t know/Not sure/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_INCOMG1",
+    "label": "Computed income categories",
+    "section": "Calculated Variables",
+    "question": "Income categories",
+    "prologue": "",
+    "value_labels": {
+      "1": "Less than $15,000",
+      "2": "$15,000 to < $25,000",
+      "3": "$25,000 to < $35,000",
+      "4": "$35,000 to < $50,000",
+      "5": "$50,000 to < $100,000",
+      "6": "$100,000 to < $200,000",
+      "7": "$200,000 or more",
+      "9": "Don’t know/Not sure/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_SMOKER3",
+    "label": "Computed Smoking Status",
+    "section": "Calculated Variables",
+    "question": "Four-level smoker status:  Everyday smoker, Someday smoker, Former smoker, Non-smoker",
+    "prologue": "",
+    "value_labels": {
+      "1": "Current smoker - now smokes every day",
+      "2": "Current smoker - now smokes some days",
+      "3": "Former smoker",
+      "4": "Never smoked",
+      "9": "Don’t know/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_RFSMOK3",
+    "label": "Current Smoking Calculated Variable",
+    "section": "Calculated Variables",
+    "question": "Adults who are current smokers",
+    "prologue": "",
+    "value_labels": {
+      "1": "No",
+      "2": "Yes",
+      "9": "Don’t know/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_CURECI3",
+    "label": "Current E-cigarette User Calculated Variable",
+    "section": "Calculated Variables",
+    "question": "Adults who are current e-cigarette users",
+    "prologue": "",
+    "value_labels": {
+      "1": "Not currently using E-cigarettes",
+      "2": "Current E-cigarette user",
+      "9": "Don’t know/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "DRNKANY6",
+    "label": "Drink any alcoholic beverages in past 30 days",
+    "section": "Calculated Variables",
+    "question": "Adults who reported having had at least one drink of alcohol in the past 30 days.",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "7": "Don’t know/Not Sure",
+      "9": "Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "DROCDY4_",
+    "label": "Computed drink-occasions-per-day",
+    "section": "Calculated Variables",
+    "question": "Drink-occasions-per-day",
+    "prologue": "",
+    "value_labels": {
+      "0": "No Drink-Occasions per day",
+      "1 - 899": "Drink-Occasions per day",
+      "900": "Don’t know/Not Sure Or Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_RFBING6",
+    "label": "Binge Drinking Calculated Variable",
+    "section": "Calculated Variables",
+    "question": "Binge drinkers (males having five or more drinks on one occasion, females having four or more drinks on one occasion)",
+    "prologue": "",
+    "value_labels": {
+      "1": "No",
+      "2": "Yes",
+      "9": "Don’t know/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_DRNKWK3",
+    "label": "Computed number of drinks of alcohol beverages per week",
+    "section": "Calculated Variables",
+    "question": "Calculated total number of alcoholic beverages consumed per week",
+    "prologue": "",
+    "value_labels": {
+      "0": "Did not drink",
+      "1 - 98999": "Number of drinks per week",
+      "99900": "Don’t know/Not sure/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_RFDRHV9",
+    "label": "Heavy Alcohol Consumption  Calculated Variable",
+    "section": "Calculated Variables",
+    "question": "Heavy drinkers (adult men having more than 14 drinks per week and adult women having more than 7 drinks per week)",
+    "prologue": "",
+    "value_labels": {
+      "1": "No",
+      "2": "Yes",
+      "9": "Don’t know/Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_FLSHOT7",
+    "label": "Flu Shot Calculated Variable",
+    "section": "Calculated Variables",
+    "question": "Adults aged 65+ who have had a ﬂu shot within the past year",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "9": "Don’t know/Not Sure Or Refused/Missing",
+      "BLANK": "Age < 65"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_PNEUMO3",
+    "label": "Pneumonia Vaccination Calculated Variable",
+    "section": "Calculated Variables",
+    "question": "Adults aged 65+ who have ever had a pneumonia vaccination",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "9": "Don’t know/Not Sure Or Refused/Missing",
+      "BLANK": "Age < 65"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "FTJUDA2_",
+    "label": "Computed Fruit Juice intake in times per day",
+    "section": "Calculated Variables",
+    "question": "Fruit juice intake in times per day",
+    "prologue": "",
+    "value_labels": {
+      "0 - 9999": "Times per day (two implied decimal places)",
+      "BLANK": "Don’t know/Not Sure Or Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "FRUTDA2_",
+    "label": "Computed Fruit intake in times per day",
+    "section": "Calculated Variables",
+    "question": "Fruit intake in times per day",
+    "prologue": "",
+    "value_labels": {
+      "0 - 9999": "Times per day (two implied decimal places)",
+      "BLANK": "Don’t know/Not Sure Or Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "GRENDA1_",
+    "label": "Computed Dark Green Vegetable intake in times per day",
+    "section": "Calculated Variables",
+    "question": "Dark green vegetable intake in times per day",
+    "prologue": "",
+    "value_labels": {
+      "0 - 9999": "Times per day (two implied decimal places)",
+      "BLANK": "Don’t know/Not Sure Or Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "FRNCHDA_",
+    "label": "Computed French Fry intake in times per day",
+    "section": "Calculated Variables",
+    "question": "French Fry intake in times per day",
+    "prologue": "",
+    "value_labels": {
+      "0 - 9999": "Times per day (two implied decimal places)",
+      "BLANK": "Don’t know/Not Sure Or Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "POTADA1_",
+    "label": "Computed Potato Servings per day",
+    "section": "Calculated Variables",
+    "question": "Potato servings per day",
+    "prologue": "",
+    "value_labels": {
+      "0 - 9999": "Times per day",
+      "BLANK": "Don’t know/Not Sure Or Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "VEGEDA2_",
+    "label": "Computed Other Vegetable intake in times per  day",
+    "section": "Calculated Variables",
+    "question": "Other vegetable intake in times per day",
+    "prologue": "",
+    "value_labels": {
+      "0 - 9999": "Times per day (two implied decimal places)",
+      "BLANK": "Don’t know/Not Sure Or Refused/Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_MISFRT1",
+    "label": "The number of missing fruit responses",
+    "section": "Calculated Variables",
+    "question": "The number of missing fruit responses",
+    "prologue": "",
+    "value_labels": {
+      "0": "No missing fruit responses",
+      "1 - 2": "Has 1 or 2 missing fruit responses"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_MISVEG1",
+    "label": "The number of missing vegetable responses",
+    "section": "Calculated Variables",
+    "question": "The number of missing vegetable responses",
+    "prologue": "",
+    "value_labels": {
+      "0": "No missing vegetable responses",
+      "1 - 4": "Has 1, 2, 3, or 4 missing vegetable responses"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_FRTRES1",
+    "label": "Missing any fruit responses",
+    "section": "Calculated Variables",
+    "question": "Missing any fruit responses",
+    "prologue": "",
+    "value_labels": {
+      "0": "Not Included - Missing Fruit Responses",
+      "1": "Included - Not Missing Fruit Responses"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_VEGRES1",
+    "label": "Missing any vegetable responses",
+    "section": "Calculated Variables",
+    "question": "Missing any vegetable responses",
+    "prologue": "",
+    "value_labels": {
+      "0": "Not Included - Missing Vegetable Responses",
+      "1": "Included - Not Missing Vegetable Responses"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_FRUTSU1",
+    "label": "Total fruits consumed per day",
+    "section": "Calculated Variables",
+    "question": "Total fruits consumed per day",
+    "prologue": "",
+    "value_labels": {
+      "0 - 99998": "Number of Fruits consumed per day (two implied decimal places)",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_VEGESU1",
+    "label": "Total vegetables consumed per day",
+    "section": "Calculated Variables",
+    "question": "Total vegetables consumed per day",
+    "prologue": "",
+    "value_labels": {
+      "0 - 99998": "Number of Vegetables consumed per day (two implied decimal places)",
+      "BLANK": "Not asked or Missing"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_FRTLT1A",
+    "label": "Consume Fruit 1 or more times per day",
+    "section": "Calculated Variables",
+    "question": "Consume Fruit 1 or more times per day",
+    "prologue": "",
+    "value_labels": {
+      "1": "Consumed fruit one or more times per day",
+      "2": "Consumed fruit < one time per day",
+      "9": "Don´t know, refused or missing values"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_VEGLT1A",
+    "label": "Consume Vegetables 1 or more times per day",
+    "section": "Calculated Variables",
+    "question": "Consume Vegetables 1 or more times per day",
+    "prologue": "",
+    "value_labels": {
+      "1": "Consumed vegetables one or more times per day",
+      "2": "Consumed vegetables < one time per day",
+      "9": "Don´t know, refused or missing values"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_FRT16A",
+    "label": "Reported consuming Fruit >16 per day",
+    "section": "Calculated Variables",
+    "question": "Reported consuming Fruit >16 per day",
+    "prologue": "",
+    "value_labels": {
+      "0": "Not Included - Values are too high",
+      "1": "Included - Values are in accepted range"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_VEG23A",
+    "label": "Reported consuming Vegetables >23 per day",
+    "section": "Calculated Variables",
+    "question": "Reported consuming Vegetables >23 per day",
+    "prologue": "",
+    "value_labels": {
+      "0": "Not Included - Values are too high",
+      "1": "Included - Values are in accepted range"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_FRUITE1",
+    "label": "Fruit Exclusion from analyses",
+    "section": "Calculated Variables",
+    "question": "Fruit Exclusion from analyses",
+    "prologue": "",
+    "value_labels": {
+      "0": "No missing values and in accepted range",
+      "1": "Missing Fruit responses",
+      "2": "Fruit values out of range"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_VEGETE1",
+    "label": "Vegetable Exclusion from analyses",
+    "section": "Calculated Variables",
+    "question": "Vegetable Exclusion from analyses",
+    "prologue": "",
+    "value_labels": {
+      "0": "No missing values and in accepted range",
+      "1": "Missing Vegetable responses",
+      "2": "Vegetable values out of range"
+    },
+    "year": 2025
+  },
+  {
+    "variable": "_AIDTST4",
+    "label": "Ever been tested for HIV calculated variable",
+    "section": "Calculated Variables",
+    "question": "Adults who have ever been tested for HIV",
+    "prologue": "",
+    "value_labels": {
+      "1": "Yes",
+      "2": "No",
+      "9": "Don’t know/Not Sure/Refused",
+      "BLANK": "Not asked or missing"
+    },
+    "year": 2025
+  }
+]

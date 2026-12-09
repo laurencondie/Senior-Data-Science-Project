@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brfss-question-tools"
+version = "0.3.0"
+description = "Explore and analyze CDC BRFSS 2025 data"
+requires-python = ">=3.9"
+dependencies = [
+  "pandas>=2.0",
+  "beautifulsoup4>=4.11",
+  "statsmodels>=0.14"
+]
+
+[tool.setuptools]
+packages = ["brfss_tools"]

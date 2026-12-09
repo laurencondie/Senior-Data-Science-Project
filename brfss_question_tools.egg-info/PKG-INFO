@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: brfss-question-tools
+Version: 0.2.0
+Summary: Search and decode CDC BRFSS 2025 codebook variables
+Requires-Python: >=3.9
+Requires-Dist: pandas>=1.5
+Requires-Dist: beautifulsoup4>=4.11
