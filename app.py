@@ -18,28 +18,24 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
  
-# ---- Color system (matches the poster: olive + terracotta) -------------
-# Circumstances are olive green, lifestyle is terracotta. Outcomes use a
-# separate eucalyptus / sand pair so they are never confused with a side.
-CIRCUMSTANCE = "#8C9B52"   # olive: circumstance factors
+CIRCUMSTANCE = "#8C9B52"
 CIRC_DARK = "#4F5E22"
 CIRC_SOFT = "#E2E5C8"
-LIFESTYLE = "#D2805F"      # terracotta: lifestyle factors
-LIFE_DARK = "#9E4527"
-LIFE_SOFT = "#F4DACB"
-HEALTHY = "#6F9A88"        # eucalyptus: healthy outcomes
-NOT_HEALTHY = "#D8C29B"    # sand: not healthy outcomes
-COMBINED = "#5C6B2E"       # deep olive: both together
-MENTAL = "#8A9C9A"         # sage grey: mental health days
+LIFESTYLE = "#DB916F"
+LIFE_DARK = "#AE5634"
+LIFE_SOFT = "#F7E3D7"
+HEALTHY = "#6F9A88"
+NOT_HEALTHY = "#D8C29B"
+COMBINED = "#5C6B2E"
+MENTAL = "#8A9C9A"
 INK = "#33352A"
 MUTED = "#8A8A76"
-# Self-rated health, best to worst (eucalyptus -> sand -> clay)
 HEALTH_SCALE = {
     "Excellent": "#5E8B78",
     "Very good": "#8DB09F",
     "Good": "#C4D3BC",
     "Fair": "#E2C99B",
-    "Poor": "#C98E6C",
+    "Poor": "#D49C7B",
 }
 CHART_FONT = dict(family="Nunito, sans-serif", color=INK)
 
@@ -69,6 +65,13 @@ hr { border-color:#E6DFC9 !important; }
                display:inline-flex; align-items:center; justify-content:center; letter-spacing:0; font-size:.72rem; }
 
 /* panels */
+/* dropdown boxes: same light grey as the table headings, so they stand out on the cream page */
+div[data-baseweb="select"] > div,
+[data-testid="stSelectbox"] div[role="group"] { background:#F7F7F6 !important; border:1px solid #E4E3DE !important;
+    border-radius:10px !important; }
+div[data-baseweb="select"] > div:hover,
+[data-testid="stSelectbox"] div[role="group"]:hover { border-color:#C9C7BD !important; }
+[data-testid="stSelectbox"] input { background:transparent !important; }
 .box { background:#FFFCF3; border:1px solid #E6DFC9; border-radius:22px; padding:22px 28px; margin:12px 0; }
 .box h3 { margin:.2rem 0 .6rem; }
 .lead { font-family:'Fraunces',Georgia,serif; font-size:1.55rem; line-height:1.3; color:#33352A; margin:4px 0 12px; }
@@ -76,23 +79,23 @@ hr { border-color:#E6DFC9 !important; }
       font-size:1.08rem; font-weight:700; color:#33352A; line-height:1.5; }
 .pq b { color:#4F5E22; }
 .note { background:#ECEAD2; padding:16px 22px; border-radius:16px; margin:14px 0; color:#33352A; }
-.note-life { background:#F4DACB; }
+.note-life { background:#F7E3D7; }
 .pill { display:inline-block; padding:4px 14px; border-radius:999px; font-size:.74rem;
         font-weight:800; letter-spacing:.06em; margin-right:6px; }
-.pill-life { background:#F4DACB; color:#9E4527; } .pill-circ { background:#E2E5C8; color:#4F5E22; }
+.pill-life { background:#F7E3D7; color:#AE5634; } .pill-circ { background:#E2E5C8; color:#4F5E22; }
 .pill-good { background:#DCE8E1; color:#46705F; } .pill-bad { background:#F1E6D2; color:#7C6236; }
 .sides { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:4px 0 12px; }
 @media (max-width:700px) { .sides { grid-template-columns:1fr; } }
 .side { border-radius:20px; padding:18px 22px; }
-.side-life { background:#F4DACB; } .side-circ { background:#E2E5C8; }
+.side-life { background:#F7E3D7; } .side-circ { background:#E2E5C8; }
 .side h3 { font-size:1.9rem; margin:0 0 .1rem; font-weight:700 !important; }
-.side-life h3 { color:#9E4527 !important; } .side-circ h3 { color:#4F5E22 !important; }
+.side-life h3 { color:#AE5634 !important; } .side-circ h3 { color:#4F5E22 !important; }
 .side p { margin:0 0 10px; color:#5B5C4B; font-size:.92rem; }
 .chip { display:inline-block; background:#FFFCF3; border-radius:999px; padding:3px 12px; margin:0 6px 6px 0;
         font-size:.84rem; font-weight:700; }
-.side-life .chip { color:#9E4527; } .side-circ .chip { color:#4F5E22; }
+.side-life .chip { color:#AE5634; } .side-circ .chip { color:#4F5E22; }
 .card { border-radius:24px; padding:22px 28px; height:100%; }
-.card-life { background:#F4DACB; } .card-circ { background:#E2E5C8; }
+.card-life { background:#F7E3D7; } .card-circ { background:#E2E5C8; }
 .card ul { margin:0; padding-left:1.1rem; line-height:1.8; }
 .soft { border-radius:20px; padding:18px 22px; color:#33352A; }
 .soft-good { background:#DCE8E1; } .soft-bad { background:#F1E6D2; }
@@ -124,7 +127,7 @@ button[data-variant="segmented_control"][aria-checked="true"] * { color:#4F5E22 
 .meter .rng { color:#5B5C4B; font-size:.86rem; font-weight:700; letter-spacing:0; text-transform:none; }
 .track { position:relative; height:12px; background:#DDD9C2; border-radius:999px; margin:30px 8px 4px; }
 .track .seg { position:absolute; top:0; bottom:0; border-radius:999px;
-              background:linear-gradient(90deg,#D2805F,#8C9B52); }
+              background:linear-gradient(90deg,#DB916F,#8C9B52); }
 .track .dot { position:absolute; top:50%; width:22px; height:22px; border-radius:50%; border:3px solid #fff;
               transform:translate(-50%,-50%); box-shadow:0 1px 4px rgba(0,0,0,.2); }
 .track .val { position:absolute; bottom:18px; transform:translateX(-50%); font-family:'Fraunces',serif;
@@ -147,7 +150,7 @@ button[data-variant="segmented_control"][aria-checked="true"] * { color:#4F5E22 
 .headline-num { font-family:'Fraunces',Georgia,serif; font-size:2.1rem; font-weight:700; }
 
 /* conclusion: the poster's box 07 */
-.footer { background:#F4DACB; color:#33352A; border-radius:26px; padding:34px 40px; margin-top:28px; }
+.footer { background:#F7E3D7; color:#33352A; border-radius:26px; padding:34px 40px; margin-top:28px; }
 .footer h2 { color:#33352A !important; }
 .footer ul { margin:10px 0 0; padding-left:1.1rem; line-height:1.9; }
 .footer .limits { color:#5B5C4B; font-size:.84rem; margin-top:14px; }
@@ -189,9 +192,6 @@ class BRFSSData:
         return {}
  
  
-# The full XPT is too big for GitHub, so the deployed app reads a small
-# Parquet copy with only the columns used here (made by make_small_data.py).
-# When running locally without it, the app falls back to the full XPT.
 SMALL_DATA_FILE = "brfss_2025_small.parquet"
 
 
@@ -224,15 +224,14 @@ def get_explorer():
  
 PAGE_ORDER = [
     "Overview",
-    "Lifestyle & Health",
-    "Circumstances & Health",
-    "Circumstances & Lifestyle",
-    "What Is Associated With Health?",
+    "Lifestyle",
+    "Circumstances",
+    "How They Compare",
+    "Which Matters Most",
     "Try It Yourself",
     "Conclusion",
 ]
  
-# Horizontal page navigation styled as tabs across the top.
 if st.session_state.get("page_navigation") not in PAGE_ORDER:
     st.session_state["page_navigation"] = "Overview"
  
@@ -313,8 +312,6 @@ page = st.radio(
  
 try:
     explorer = get_explorer()
-    # cache_resource already keeps one shared copy; cache_data would copy the
-    # whole survey on every rerun.
     data = explorer.load_data()
 except Exception as exc:
     st.error("The website could not load the BRFSS data.")
@@ -347,19 +344,12 @@ CIRCUMSTANCE_FACTOR_DEFINITIONS = {
     "Employment status": ["EMPLOY1"],
 }
  
-# Which factor and which side of the project each BRFSS variable belongs to.
 VARIABLE_FACTOR = {v: name for defs in (LIFESTYLE_FACTOR_DEFINITIONS, CIRCUMSTANCE_FACTOR_DEFINITIONS)
                    for name, candidates in defs.items() for v in candidates}
 VARIABLE_GROUP = {v: group for group, defs in (("Lifestyle", LIFESTYLE_FACTOR_DEFINITIONS),
                                               ("Circumstances", CIRCUMSTANCE_FACTOR_DEFINITIONS))
                   for candidates in defs.values() for v in candidates}
  
-# Valid answers for each variable, from the 2025 BRFSS codebook. Codes that are
-# not listed (Don't know, Refused, Not asked, Missing) become missing. Codes are
-# listed per variable because the same number can be a real answer in one
-# question and a nonresponse code in another: 7 is "Retired" in EMPLOY1 and
-# "$50,000 to under $75,000" in INCOME3. Codes that share a label are combined
-# into one group, in order of the first code.
 VALUE_LABELS = {
     "_TOTINDA": {1: "Exercised in past 30 days", 2: "No exercise in past 30 days"},
     "EXERANY2": {1: "Exercised in past 30 days", 2: "No exercise in past 30 days"},
@@ -379,7 +369,6 @@ VALUE_LABELS = {
                  4: "Food rarely ran out", 5: "Food never ran out"},
     "SDHBILLS": {1: "Could not pay housing bills", 2: "Able to pay housing bills"},
     "SDHTRNSP": {1: "Lacked reliable transportation", 2: "Had reliable transportation"},
-    # Very small groups are combined so their estimates are not too unstable.
     "EDUCA": {1: "Did not finish high school", 2: "Did not finish high school",
               3: "Did not finish high school", 4: "High school graduate or GED",
               5: "Some college (1–3 years)", 6: "College graduate (4+ years)"},
@@ -395,15 +384,10 @@ VALUE_LABELS = {
                 7: "Retired", 8: "Unable to work"},
 }
  
-# Fruit and vegetable totals are stored with two implied decimals (150 = 1.5 a
-# day). CDC flags more than 16 fruits or 23 vegetables a day as implausible.
 SERVING_LIMITS = {"_FRUTSU1": 16, "_VEGESU1": 23}
 SERVING_LABELS = ["None", "More than 0 to 1 per day", "More than 1 to 2 per day", "More than 2 per day"]
 SLEEP_LABELS = ["5 hours or less", "6 hours", "7–8 hours", "9 hours or more"]
  
-# The comparison group for each factor in the adjusted model: the recommended
-# behavior or the most advantaged circumstance, so every other group is
-# compared with the same kind of baseline.
 REFERENCE_LEVELS = {
     "SLEPTIM1": "7–8 hours", "_TOTINDA": "Exercised in past 30 days",
     "EXERANY2": "Exercised in past 30 days", "_FRUTSU1": "More than 2 per day",
@@ -427,7 +411,7 @@ def show_hero():
 
 
 def kicker(text, number=None):
-    num = f"<span class='num'>{number:02d}</span>" if number else ""
+    num = ""
     st.markdown(f"<div class='kicker'>{num}{text}</div>", unsafe_allow_html=True)
 
 
@@ -440,20 +424,16 @@ def section_title(kicker_text, title, subtitle):
 
 def show_why_ask():
     st.markdown("""
-    <div class="box">
-      <div class="kicker"><span class="num">01</span>Why ask?</div>
-      <div class="lead">Health advice usually focuses on choices: sleep more, exercise, eat well, don’t smoke.</div>
-      <div class="pq">But people don’t all have the same money, time, neighborhoods, or access to care.
-      <b>So how much of health is really up to us?</b></div>
-    </div>""", unsafe_allow_html=True)
-
+    <div class="lead">Health advice usually focuses on choices: sleep more, exercise, eat well, don’t smoke.</div>
+    <p style="font-size:1.08rem">But people don’t all have the same money, time, neighborhoods, or access to care.
+    <b>So how much of health is really up to us?</b> Let's compare lifestyle choices with life circumstances to see what role each one plays in our health.</p>""", unsafe_allow_html=True)
 
 def show_two_sides(number=2):
     life = ["Sleep", "Exercise", "Fruit", "Vegetables", "Smoking"]
     circ = ["Income", "Food insecurity", "Housing bills", "Transportation", "Education",
             "Employment", "Neighborhood safety", "Cost of care", "Health coverage"]
     chips = lambda items: "".join(f"<span class='chip'>{i}</span>" for i in items)
-    st.markdown(f"<div class='kicker'><span class='num'>{number:02d}</span>Two sides of health</div>"
+    st.markdown(f""
                 f"<div class='sides'><div class='side side-life'><h3>Lifestyle</h3>"
                 f"<p>Day-to-day behaviors, often seen as personal choices</p>{chips(life)}</div>"
                 f"<div class='side side-circ'><h3>Circumstances</h3>"
@@ -478,19 +458,17 @@ def categorize_factor(variable, series):
     if variable in SERVING_LIMITS:
         nonzero = values[values > 0]
         if len(nonzero) and nonzero.median() > 20:
-            values = values / 100  # stored with two implied decimals
+            values = values / 100
         values = values.where(values.between(0, SERVING_LIMITS[variable]))
         groups = pd.cut(values, bins=[-0.001, 0.001, 1, 2, float("inf")],
                         labels=SERVING_LABELS, include_lowest=True)
         return pd.Series(groups, index=series.index)
     if variable == "SLEPTIM1":
-        values = values.where(values.between(1, 24))  # 77 and 99 are nonresponse
+        values = values.where(values.between(1, 24))
         groups = pd.cut(values, bins=[0, 5, 6, 8, 24], labels=SLEEP_LABELS, include_lowest=True)
         return pd.Series(groups, index=series.index)
     labels = VALUE_LABELS.get(variable)
     if labels is None:
-        # Variable without a known codebook entry: drop the usual nonresponse
-        # codes and keep the remaining codes as groups.
         values = values.where(~values.isin([7, 9, 77, 99, 777, 999]))
         labels = {code: str(int(code)) if float(code).is_integer() else str(code)
                   for code in sorted(values.dropna().unique())}
@@ -505,7 +483,6 @@ def _weighted_factor_outcomes(variable):
     weights = pd.to_numeric(data["_LLCPWT"], errors="coerce")
     general = pd.to_numeric(data["GENHLTH"], errors="coerce")
     mental = pd.to_numeric(data["MENTHLTH"], errors="coerce") if "MENTHLTH" in data else pd.Series(index=data.index, dtype=float)
-    # BRFSS uses 88 to mean zero days.
     mental = mental.replace(88, 0)
     frame = pd.DataFrame({"Category": factor, "Weight": weights, "General": general,
                           "Mental": mental})
@@ -565,7 +542,7 @@ def render_factor_comparison(factor_definitions):
         st.subheader("Mental health")
         fig2 = px.bar(results, x="Category", y="Average mentally unhealthy days",
                       text="Average mentally unhealthy days")
-        fig2.update_traces(marker_color=MENTAL, marker_line_width=0, texttemplate="%{text:.1f}",
+        fig2.update_traces(marker_color=HEALTH_SCALE["Poor"], marker_line_width=0, texttemplate="%{text:.1f}",
                            textposition="outside")
         fig2.update_layout(xaxis_title="", yaxis_title="Average days mental health was not good (0–30)",
                            yaxis_range=[0, max(5, results["Average mentally unhealthy days"].max() * 1.2)])
@@ -630,6 +607,16 @@ def _weighted_auc(y, score, weights):
     return float((by_score["pos"] * (negatives_below + 0.5 * by_score["neg"])).sum() / (total_pos * total_neg))
  
  
+def _weighted_roc(y, score, weights, points=60):
+    """Weighted ROC curve (false positive rate, true positive rate), thinned to about `points` points."""
+    by_score = pd.DataFrame({"s": score, "pos": weights * y, "neg": weights * (1 - y)}
+                            ).groupby("s").sum().sort_index(ascending=False)
+    tpr = np.concatenate([[0.0], by_score["pos"].cumsum().to_numpy() / by_score["pos"].sum()])
+    fpr = np.concatenate([[0.0], by_score["neg"].cumsum().to_numpy() / by_score["neg"].sum()])
+    keep = np.unique(np.linspace(0, len(fpr) - 1, min(points, len(fpr))).astype(int))
+    return fpr[keep], tpr[keep]
+
+
 def _survey_covariance(design_values, weights, y, probability, strata, psus):
     """Taylor-linearized sandwich variance: weighted score contributions are
     summed by PSU within each BRFSS stratum."""
@@ -673,8 +660,6 @@ def _odds_in_words(odds_ratio):
     return f"{(1 - odds_ratio) * 100:.0f}% lower odds"
  
  
-# The two outcomes the analysis page can switch between. In both, 1 is the
-# good outcome, so odds ratios below 1 always mean a worse outcome.
 OUTCOMES = {
     "general": {
         "name": "General health",
@@ -737,7 +722,6 @@ def fit_weighted_association_model(frame, outcome="general"):
     y = y_all.loc[index].to_numpy(dtype=float)
     if len(np.unique(y)) != 2:
         raise ValueError("Everyone in the complete-case sample has the same health grouping.")
-    # Normalizing weights to mean one leaves the estimates unchanged.
     weights = w_all.loc[index].astype(float)
     weights = (weights / weights.mean()).to_numpy()
  
@@ -785,10 +769,6 @@ def fit_weighted_association_model(frame, outcome="general"):
         })
     results = pd.DataFrame(rows)
  
-    # Adjusted predictions: give everyone the chosen answers for some factors,
-    # keep each person's other answers as they are, and take the weighted
-    # average predicted chance of the good outcome. Confidence intervals use
-    # the delta method with the survey covariance.
     design_values = design.to_numpy(dtype=float)
     linear = design_values @ params
     total_weight = weights.sum()
@@ -822,10 +802,8 @@ def fit_weighted_association_model(frame, outcome="general"):
             })
     predicted = pd.DataFrame(predicted_rows)
  
-    # Best and worst case for each side: every factor on that side set to its
-    # group with the highest (best) or lowest (worst) adjusted prediction,
-    # with everyone's answers on the other side kept as they are.
     best_worst_rows = []
+    profiles = {}
     for side, variables in (("Lifestyle", lifestyle), ("Circumstances", circumstance)):
         if not variables:
             continue
@@ -835,15 +813,26 @@ def fit_weighted_association_model(frame, outcome="general"):
             for v in variables:
                 rows_v = side_predicted[side_predicted["Factor"] == VARIABLE_FACTOR.get(v, v)]
                 assignments[v] = rows_v.loc[getattr(rows_v["Predicted % healthy"], pick)(), "Group"]
+            profiles[(side, case)] = assignments
             estimate, lower, upper = scenario(assignments)
             best_worst_rows.append({"Side": side, "Case": case, "Predicted % healthy": estimate,
                                     "Lower": lower, "Upper": upper,
                                     "Groups": "; ".join(f"{VARIABLE_FACTOR.get(v, v)}: {g}" for v, g in assignments.items())})
     best_worst = pd.DataFrame(best_worst_rows)
+
+    habit_mix_rows = []
+    if lifestyle and circumstance:
+        for habits, habit_label in (("Best", "Healthiest habits"), ("Worst", "Least healthy habits")):
+            for place, place_label in (("Worst", "Least favorable circumstances"),
+                                       ("Best", "Most favorable circumstances")):
+                estimate, lower, upper = scenario({**profiles[("Lifestyle", habits)],
+                                                   **profiles[("Circumstances", place)]})
+                habit_mix_rows.append({"Habits": habit_label, "Circumstances": place_label,
+                                       "Predicted % healthy": estimate, "Lower": lower, "Upper": upper})
+    habit_mix = pd.DataFrame(habit_mix_rows)
  
-    # How well does each set of factors, on its own, separate Healthy from
-    # Not healthy respondents? Same respondents and weights for all three.
     model_fit = []
+    roc_rows = []
     for label, variables in (("Lifestyle only", lifestyle), ("Circumstances only", circumstance),
                              ("Both together", predictors)):
         if not variables:
@@ -854,6 +843,9 @@ def fit_weighted_association_model(frame, outcome="general"):
             sub_design, _ = _build_design(groups, references, variables)
             score = np.asarray(sm.GLM(y, sub_design, family=sm.families.Binomial(),
                                       var_weights=weights).fit().fittedvalues, dtype=float)
+        fpr, tpr = _weighted_roc(y, np.round(score, 10), weights)
+        roc_rows += [{"Factors used": label, "False positive rate": f * 100, "True positive rate": t * 100}
+                     for f, t in zip(fpr, tpr)]
         model_fit.append({"Factors used": label, "Factors": len(variables),
                           "Correctly ranked pairs (%)": _weighted_auc(y, np.round(score, 10), weights) * 100})
  
@@ -865,9 +857,10 @@ def fit_weighted_association_model(frame, outcome="general"):
         "covariance_method": covariance_method,
         "references": {VARIABLE_FACTOR.get(v, v): references[v] for v in predictors},
         "predicted": predicted,
+        "roc": pd.DataFrame(roc_rows),
         "best_worst": best_worst,
+        "habit_mix": habit_mix,
         "outcome": outcome,
-        # For the "Try it yourself" page.
         "lifestyle_variables": lifestyle,
         "circumstance_variables": circumstance,
         "levels": {v: [str(level) for level in groups[v].cat.categories if (groups[v] == level).any()]
@@ -880,14 +873,12 @@ def fit_weighted_association_model(frame, outcome="general"):
  
 @st.cache_data(show_spinner="Fitting the adjusted model. The first run can take a minute...")
 def get_association_results(_frame, model_version, outcome="general"):
-    # model_version is part of the cache key: bump it whenever the model code
-    # changes so Streamlit does not reuse results saved by an older version.
     return fit_weighted_association_model(_frame, outcome)
  
  
-MODEL_VERSION = 5
-REQUIRED_MODEL_KEYS = {"results", "model_fit", "predicted", "references", "eligible_n", "complete_n",
-                       "levels", "coefficients", "best_worst"}
+MODEL_VERSION = 7
+REQUIRED_MODEL_KEYS = {"roc", "results", "model_fit", "predicted", "references", "eligible_n", "complete_n",
+                       "levels", "coefficients", "best_worst", "habit_mix"}
  
  
 def load_association_results(outcome="general"):
@@ -895,7 +886,7 @@ def load_association_results(outcome="general"):
     try:
         model = get_association_results(data, MODEL_VERSION, outcome)
         if not REQUIRED_MODEL_KEYS <= set(model):
-            get_association_results.clear()  # saved by an older version of the app
+            get_association_results.clear()
             model = get_association_results(data, MODEL_VERSION, outcome)
         return model
     except Exception as exc:
@@ -921,7 +912,6 @@ def plain_takeaways(results, per_side=3):
     clear = results[results["Clear difference"] & np.isfinite(results["Odds ratio"])].copy()
     clear["Size"] = np.abs(np.log(clear["Odds ratio"]))
     for side in ["Lifestyle", "Circumstances"]:
-        # The largest difference within each factor, then the factors with the largest ones.
         top = (clear[clear["Side"] == side].sort_values("Size", ascending=False)
                .drop_duplicates("Factor").head(per_side))
         lines[side] = [
@@ -986,11 +976,39 @@ def _meter(points, worst, best, label, dark, good_word="predicted good health"):
       </div>"""
 
 
-def show_headline(model, numbers=(4, 5)):
+def conclusion_answer(model):
+    """A short plain-language answer to the research question, from the model's numbers."""
+    best_worst = model.get("best_worst")
+    numbers = headline_numbers(model["model_fit"])
+    if best_worst is None or best_worst.empty or numbers is None:
+        return ""
+    gap = {}
+    for side in ("Circumstances", "Lifestyle"):
+        rows = best_worst[best_worst["Side"] == side].set_index("Case")
+        gap[side] = rows.loc["Best", "Predicted % healthy"] - rows.loc["Worst", "Predicted % healthy"]
+    life, circ, both, _ = numbers
+    if gap["Circumstances"] > gap["Lifestyle"] and circ > life:
+        verdict = ("<b>Only partly.</b> Our habits matter, but the circumstances we live in matter more. "
+                   f"Going from the least to the most favorable circumstances shifts the predicted share in good "
+                   f"health by <b>{gap['Circumstances']:.0f} points</b>, compared with <b>{gap['Lifestyle']:.0f} points</b> "
+                   f"for habits, and circumstances alone sort healthy from unhealthy people better "
+                   f"(<b>{circ:.0f}%</b> vs <b>{life:.0f}%</b>).")
+    elif gap["Lifestyle"] > gap["Circumstances"] and life > circ:
+        verdict = ("<b>Largely, yes.</b> In this survey our habits are more closely tied to health than our "
+                   f"circumstances: {gap['Lifestyle']:.0f} points for habits vs {gap['Circumstances']:.0f} for "
+                   f"circumstances, and {life:.0f}% vs {circ:.0f}% for telling healthy and unhealthy people apart.")
+    else:
+        verdict = ("<b>Partly.</b> Habits and circumstances are tied to health by similar amounts "
+                   f"({gap['Lifestyle']:.0f} vs {gap['Circumstances']:.0f} points).")
+    return (verdict + f" Together they tell us the most ({both:.0f}%), so <b>health is not just a matter of "
+            "personal choice: it also depends on the resources and conditions people have.</b>")
+
+
+def show_headline(model, numbers=(4, 5), parts=("main", "side")):
     """The poster's two key boxes: the main finding (worst-to-best swing on each
     side) and which side tells us more (AUC of each set of factors)."""
     best_worst = model.get("best_worst")
-    if best_worst is not None and not best_worst.empty:
+    if "main" in parts and best_worst is not None and not best_worst.empty:
         swing = {}
         for side in ("Circumstances", "Lifestyle"):
             rows = best_worst[best_worst["Side"] == side].set_index("Case")
@@ -1001,8 +1019,10 @@ def show_headline(model, numbers=(4, 5)):
             l_gap = swing["Lifestyle"][1] - swing["Lifestyle"][0]
             if c_gap >= l_gap * 1.1:
                 claim = "The circumstances we face are more closely tied to health than our habits."
-                sub = (f"Moving circumstances from their worst to their best profile changed predicted good "
-                       f"health {_times_phrase(c_gap / l_gap)} doing the same with lifestyle.")
+                sub = (f"This model shows that someone with the least fortunate circumstances has only a "
+                       f"{swing['Circumstances'][0]:.0f}% predicted chance of saying they have good health, whereas "
+                       f"even with the least healthy lifestyle choices, there is still a "
+                       f"{swing['Lifestyle'][0]:.0f}% chance of someone reporting themselves as healthy.")
             elif l_gap >= c_gap * 1.1:
                 claim = "Our habits are more closely tied to health than the circumstances we face."
                 sub = (f"Moving lifestyle from its worst to its best profile changed predicted good health "
@@ -1014,7 +1034,6 @@ def show_headline(model, numbers=(4, 5)):
                              for side, (w, b) in sorted(swing.items(), key=lambda kv: kv[1][0] - kv[1][1]))
             st.markdown(f"""
             <div class="finding">
-              <div class="kicker"><span class="num">{numbers[0]:02d}</span>The main finding</div>
               <div class="claim">{claim}</div>
               <div class="sub">{sub}</div>
               {meters}
@@ -1024,11 +1043,11 @@ def show_headline(model, numbers=(4, 5)):
             </div>""", unsafe_allow_html=True)
 
     numbers_auc = headline_numbers(model["model_fit"])
-    if numbers_auc is None:
+    if "side" not in parts or numbers_auc is None:
         return
     life, circ, both, _ = numbers_auc
     if circ - life >= 2:
-        title = "Circumstances tell us more about who is healthy"
+        title = "Circumstances tell us more about who is healthy (AUC)"
         why = ("<b>Why it matters:</b> knowing someone’s income, job, and neighborhood tells you more about their "
                "health than knowing their habits. Advice that focuses only on personal choices misses a big part "
                "of the picture.")
@@ -1044,22 +1063,59 @@ def show_headline(model, numbers=(4, 5)):
         f"<div class='t'>{label}</div><div class='bar'><div style='width:{value:.0f}%;background:{bar}'></div></div></div>")
     st.markdown(f"""
     <div class="box">
-      <div class="kicker"><span class="num">{numbers[1]:02d}</span>Which side tells us more?</div>
-      <h3>{title}</h3>
+      <h3 style="font-size:1.9rem;line-height:1.22">{title}</h3>
       <div class="tiles">
         {tile(life, "Lifestyle only", LIFE_SOFT, LIFE_DARK, LIFESTYLE)}
         {tile(circ, "Circumstances only", CIRC_SOFT, CIRC_DARK, CIRCUMSTANCE)}
         {tile(both, "Both together", CIRC_SOFT, CIRC_DARK, COMBINED)}
       </div>
-      <div class="small"><b>AUC</b> (area under the curve) measures how well a set of factors separates people in
-      good health from people who aren’t. It is the chance that a randomly picked healthy person gets a higher
-      predicted score than a randomly picked unhealthy person, so higher is better.</div>
       <div class="note" style="margin-bottom:0">{why}</div>
     </div>""", unsafe_allow_html=True)
 
 
-# Habits counted as the healthier choice on the Circumstances & Lifestyle page:
-# (menu label, groups that count, phrase used in a sentence about a group of people).
+def show_habit_mix(model, outcome_info):
+    """Same habits, different lives: the healthiest and least healthy habits
+    under the least and most favorable circumstances."""
+    mix = model.get("habit_mix")
+    if mix is None or mix.empty:
+        return
+    cell = mix.set_index(["Habits", "Circumstances"])["Predicted % healthy"]
+    good_hard = cell[("Healthiest habits", "Least favorable circumstances")]
+    good_easy = cell[("Healthiest habits", "Most favorable circumstances")]
+    bad_easy = cell[("Least healthy habits", "Most favorable circumstances")]
+    st.subheader("Same habits, different lives")
+    st.write(
+        "What if two people had exactly the same healthy habits, but very different lives? This graph "
+        "compares people with the healthiest and the least healthy habits, then puts each of them in the least "
+        "favorable circumstances and in the most favorable ones."
+    )
+    plot = mix.copy()
+    plot["Label"] = plot["Predicted % healthy"].map("{:.0f}%".format)
+    plot["95% CI"] = plot["Lower"].map("{:.0f}".format) + "–" + plot["Upper"].map("{:.0f}".format) + "%"
+    fig = px.bar(
+        plot, x="Predicted % healthy", y="Habits", color="Circumstances", orientation="h",
+        barmode="group", text="Label",
+        color_discrete_map={"Least favorable circumstances": "#B9C189", "Most favorable circumstances": CIRC_DARK},
+        category_orders={"Habits": ["Healthiest habits", "Least healthy habits"],
+                         "Circumstances": ["Most favorable circumstances", "Least favorable circumstances"]},
+        hover_data={"Predicted % healthy": ":.1f", "95% CI": True, "Label": False},
+    )
+    fig.update_traces(textposition="outside", cliponaxis=False, marker_line_width=0,
+                      textfont=dict(color=INK, size=15))
+    fig.update_layout(xaxis_title=outcome_info["percent"], yaxis_title="", xaxis_range=[0, 108],
+                      height=340, bargap=0.28, bargroupgap=0.08, legend_title_text="",
+                      legend_traceorder="reversed", legend_orientation="h", legend_y=-0.3)
+    fig.update_xaxes(tickvals=[0, 20, 40, 60, 80, 100])
+    st.plotly_chart(style_fig(fig), width="stretch", key=f"habit_mix_{model['outcome']}")
+    text = (f"With the **same healthy habits**, the predicted chance of {md_safe(outcome_info['good'])} is "
+            f"**{good_hard:.0f}%** in the least favorable circumstances and **{good_easy:.0f}%** in the most "
+            f"favorable ones, a gap of **{good_easy - good_hard:.0f} points**.")
+    if bad_easy > good_hard:
+        text += (f" People with the **least healthy habits** but the most favorable circumstances "
+                 f"(**{bad_easy:.0f}%**) still come out way ahead of people with the healthiest habits in the "
+                 f"least favorable circumstances.")
+    st.markdown(text)
+
 HEALTHY_BEHAVIOR = {
     "SLEPTIM1": ("Sleeps 7 or more hours", ["7–8 hours", "9 hours or more"], "sleep 7 or more hours"),
     "_TOTINDA": ("Exercised in the past 30 days", ["Exercised in past 30 days"], "exercised in the past 30 days"),
@@ -1131,9 +1187,6 @@ if page == "Overview":
     show_hero()
     show_why_ask()
     show_two_sides(2)
-    overview_model = load_association_results()
-    if overview_model is not None:
-        show_headline(overview_model, numbers=(3, 4))
 
     st.divider()
     st.header("Understanding the data behind the project")
@@ -1146,9 +1199,8 @@ if page == "Overview":
     )
  
     st.divider()
-    section_title("", "How is people's self-reported health?",
-                  "Before comparing lifestyle and circumstances, we’ll start with how adults describe their own health. For this project we are describing healthy with those who rated themselves having either Excellent, Very good, or Good health and unhealthy as those who rated themselves Fair or Poor.")
-    # Weighted share of each valid answer (Don't know, Refused and missing left out).
+    section_title("", "How do people rate their own health?",
+                  "Before comparing lifestyle and circumstances, we’ll start with how adults describe their own health. For this project, we describe people as healthy if they rated their health as Excellent, Very good, or Good, and as unhealthy if they rated it as Fair or Poor.")
     health_codes = {1: "Excellent", 2: "Very good", 3: "Good", 4: "Fair", 5: "Poor"}
     general = pd.to_numeric(data["GENHLTH"], errors="coerce")
     survey_weight = pd.to_numeric(data["_LLCPWT"], errors="coerce")
@@ -1169,7 +1221,6 @@ if page == "Overview":
     style_fig(fig)
     st.plotly_chart(fig, width='stretch')
  
-    # A second view groups responses into healthy vs. not healthy general health.
     health_order = ["Excellent", "Very good", "Good", "Fair", "Poor"]
     health_data = labels.copy()
     health_data["Response"] = pd.Categorical(health_data["Response"], categories=health_order, ordered=True)
@@ -1198,36 +1249,30 @@ if page == "Overview":
         "Next, explore how each factor is associated with overall general health and mental health. "
         "The final analysis then puts all of the factors into one model together."
     )
-    st.write("Use the tabs across the top or the Next page button below to continue through the project.")
 
-elif page == "Circumstances & Health":
+elif page == "Circumstances":
     circumstance_factors = CIRCUMSTANCE_FACTOR_DEFINITIONS
     section_title(
+        "",
         "Circumstances",
-        "Circumstances and health",
         "Explore how financial resources, education, employment, healthcare access, and neighborhood conditions relate to health."
-    )
-    st.write(
-        "Circumstances describe the social, economic, and environmental conditions that shape "
-        "the options and resources available to people. These factors are not simply individual choices. "
-        "Select a factor below to compare its response categories with overall and mental health."
     )
     render_factor_comparison(circumstance_factors)
  
-elif page == "Lifestyle & Health":
+elif page == "Lifestyle":
     lifestyle_factors = LIFESTYLE_FACTOR_DEFINITIONS
     section_title(
+        "",
         "Lifestyle",
-        "Lifestyle and health",
         "Explore five lifestyle factors and compare each one with overall general health and mental health."
     )
     render_factor_comparison(lifestyle_factors)
  
-elif page == "Circumstances & Lifestyle":
+elif page == "How They Compare":
     section_title(
-        "Even habits follow circumstances",
-        "Do circumstances shape lifestyle?",
-        "If lifestyle were purely a personal choice, healthy habits would look about the same whatever "
+        "",
+        "How they compare",
+        "Do circumstances shape lifestyle? If lifestyle were purely a personal choice, healthy habits would look about the same whatever "
         "someone's income, education, or situation. This page checks whether they do. Start with exercise "
         "by household income, then try other pairs."
     )
@@ -1260,7 +1305,7 @@ elif page == "Circumstances & Lifestyle":
             fig.update_traces(marker_color=LIFESTYLE, marker_line_width=0, texttemplate="%{text:.1f}%",
                               textposition="outside", textfont_color=INK, cliponaxis=False)
             fig.update_layout(xaxis_title=f"% of people who: {habit_label.lower()}", yaxis_title="",
-                              xaxis_range=[0, 100], bargap=0.6, height=max(240, 34 * len(habit) + 110))
+                              xaxis_range=[0, 100], bargap=0.4, height=max(260, 40 * len(habit) + 110))
             st.plotly_chart(style_fig(fig), width="stretch")
             low = habit.loc[habit["Percent"].idxmin()]
             high = habit.loc[habit["Percent"].idxmax()]
@@ -1278,9 +1323,9 @@ elif page == "Circumstances & Lifestyle":
                 f"<div style='font-family:Fraunces,serif;font-weight:700;font-size:2.4rem;color:{LIFE_DARK};"
                 f"line-height:1;white-space:nowrap'>{headline.split(' ')[0]}<div style='font-family:Nunito,sans-serif;"
                 f"font-size:.8rem;font-weight:700'>{' '.join(headline.split(' ')[1:])}</div></div>"
-                f"<div>People in the group <strong>{html_safe(high['Group'])}</strong> ({high['Percent']:.1f}%) were "
+                f"<div>People in the group <strong>{html_safe(high['Group'])}</strong> were "
                 f"{relative:.0f}% more likely to say they {habit_phrase} than people in the group "
-                f"<strong>{html_safe(low['Group'])}</strong> ({low['Percent']:.1f}%). {verdict}</div></div>"
+                f"<strong>{html_safe(low['Group'])}</strong>. {verdict}</div></div>"
                 if gap >= 5 and np.isfinite(relative) else
                 f"<div class='note note-life'>{headline}. {verdict}</div>",
                 unsafe_allow_html=True)
@@ -1304,8 +1349,8 @@ elif page == "Circumstances & Lifestyle":
  
 elif page == "Try It Yourself":
     section_title(
-        "Try it yourself",
-        "Explore your own picture",
+        "",
+        "Try your own answers",
         "Pick your answers below to see your chance of good health, and how much it would change "
         "with healthier habits or better life circumstances."
     )
@@ -1360,15 +1405,19 @@ elif page == "Try It Yourself":
                        f"(+{habit_gain:.0f} points) than better life circumstances (+{circumstance_gain:.0f} points).")
         st.markdown(f"**{verdict}**")
  
-elif page == "What Is Associated With Health?":
+elif page == "Which Matters Most":
     section_title(
-        "Putting it all together",
-        "What is associated with better health?",
-        "The earlier pages looked at one factor at a time, but the factors are tangled together: people "
-        "with lower incomes, for example, are also more likely to smoke or lack insurance. This page "
-        "puts every factor into one model, so each result already accounts for the others."
+        "",
+        "Which matters most for health?",
+        "The earlier pages looked at one factor at a time, but in real life the factors are intertwined."
+        " This page puts every factor into one model, so each result already accounts for the others."
     )
- 
+    st.markdown(
+        "**We will be using a weighted logistic regression model for these predictions.** It uses all respondents' answers about "
+        "their habits and circumstances to estimate each person's chance of being healthy. The BRFSS survey "
+        "weights help the results better represent U.S. adults."
+    )
+
     outcome_names = {"General health": "general"}
     if "MENTHLTH" in data.columns:
         outcome_names["Mental health"] = "mental"
@@ -1386,72 +1435,43 @@ elif page == "What Is Associated With Health?":
         results = model["results"]
         predicted = model["predicted"]
         percent_label = outcome_info["percent"]
- 
-        # 1. The whole answer in one chart
-        st.subheader("1. The answer at a glance")
+        show_headline(model, numbers=(3, 4), parts=("main",))
         best_worst = model["best_worst"]
         if not best_worst.empty:
-            chart = best_worst.copy()
-            chart["Case"] = chart["Case"].map({"Worst": "Least favorable", "Best": "Most favorable"})
-            fig = px.bar(
-                chart, x="Predicted % healthy", y="Side", color="Case", orientation="h", barmode="group",
-                text="Predicted % healthy",
-                error_x=chart["Upper"] - chart["Predicted % healthy"],
-                error_x_minus=chart["Predicted % healthy"] - chart["Lower"],
-                color_discrete_map={"Least favorable": LIFESTYLE, "Most favorable": CIRCUMSTANCE},
-                category_orders={"Side": ["Lifestyle", "Circumstances"],
-                                 "Case": ["Least favorable", "Most favorable"]},
-            )
-            fig.update_traces(texttemplate="%{text:.0f}%", textposition="inside", insidetextanchor="start",
-                              textfont_color=INK, marker_line_width=0,
-                              error_x=dict(color=INK, thickness=1.2, width=4))
-            fig.update_layout(xaxis_title=percent_label, yaxis_title="", xaxis_range=[0, 100],
-                              bargap=0.35, height=330, legend_orientation="h", legend_y=-0.3)
-            st.plotly_chart(style_fig(fig), width="stretch", key=f"glance_{outcome}")
-            gaps = {row["Side"]: None for _, row in best_worst.iterrows()}
-            for side in gaps:
-                side_rows = best_worst[best_worst["Side"] == side].set_index("Case")
-                gaps[side] = (side_rows.loc["Worst", "Predicted % healthy"], side_rows.loc["Best", "Predicted % healthy"])
-            sentences = []
-            for side in ["Circumstances", "Lifestyle"]:
-                if side in gaps:
-                    worst, best = gaps[side]
-                    sentences.append(f"from the least to the most favorable <strong>{side.lower()}</strong>, "
-                                     f"the predicted share {outcome_info['good']} goes from {worst:.0f}% to "
-                                     f"{best:.0f}% (a gap of {best - worst:.0f} points)")
-            if sentences:
-                st.markdown("<div class='note'>Going " + "; going ".join(sentences) + ". In each case the "
-                            "other side's answers are kept exactly as people gave them.</div>",
-                            unsafe_allow_html=True)
             with st.expander("What counts as least and most favorable?"):
                 st.write("For each factor on that side, the model picks the group with the lowest (least "
-                         "favorable) or highest (most favorable) adjusted prediction, then applies all of "
-                         "those groups at once. Thin lines are 95% confidence intervals.")
+                         "favorable) or highest (most favorable) prediction, then applies all of those "
+                         "groups at once.")
                 st.dataframe(best_worst[["Side", "Case", "Groups"]], width="stretch", hide_index=True)
- 
-        # 2. The five factors that matter most
-        st.subheader("2. The five factors with the biggest gaps")
-        spans = []
-        for factor, rows in predicted.groupby("Factor", sort=False):
-            low, high = rows.loc[rows["Predicted % healthy"].idxmin()], rows.loc[rows["Predicted % healthy"].idxmax()]
-            clear = results.loc[results["Factor"] == factor, "Clear difference"].any()
-            spans.append({"Factor": factor, "Side": rows["Side"].iloc[0], "Low": low, "High": high,
-                          "Gap": high["Predicted % healthy"] - low["Predicted % healthy"], "Clear": clear})
-        spans = sorted(spans, key=lambda item: item["Gap"], reverse=True)[:5]
-        for item in spans:
-            pill = "pill-life" if item["Side"] == "Lifestyle" else "pill-circ"
-            note = "" if item["Clear"] else " <em>(no group differs clearly from the baseline)</em>"
-            st.markdown(
-                f"<p><span class='pill {pill}'>{item['Side'].upper()}</span> "
-                f"<strong>{item['Factor']}:</strong> the predicted share {outcome_info['good']} ranges from "
-                f"{item['Low']['Predicted % healthy']:.0f}% for <em>{html_safe(item['Low']['Group'])}</em> to "
-                f"{item['High']['Predicted % healthy']:.0f}% for <em>{html_safe(item['High']['Group'])}</em>, "
-                f"a gap of <strong>{item['Gap']:.0f} points</strong>.{note}</p>",
-                unsafe_allow_html=True)
-        st.caption("Each gap is between the factor's lowest and highest group, with every other factor "
-                   "kept as people answered. Gaps are rounded to whole points.")
- 
-        # 3. Everything else, tucked away
+
+        show_habit_mix(model, outcome_info)
+
+        st.subheader("Which side tells us more?")
+        st.markdown(
+            "To compare the two sides another way, we fit the model three times: with **lifestyle only**, "
+            "with **circumstances only**, and with **both together**. Then we check how well each version "
+            "tells apart people who are healthy from people who aren't.\n\n"
+            "- An **ROC curve** shows this. Each point is one cut-off for calling someone \"healthy\". "
+            "It plots how many truly healthy people the model catches (up) against how many unhealthy "
+            "people it wrongly flags as healthy (across). A curve that bows toward the top-left corner "
+            "is better.\n"
+            "- The **AUC** (area under the curve) sums this up in one number: the chance that a randomly "
+            "picked healthy person gets a higher score than a randomly picked unhealthy person. "
+        )
+        roc = model.get("roc")
+        if roc is not None and not roc.empty:
+            fig_roc = px.line(roc, x="False positive rate", y="True positive rate", color="Factors used",
+                              color_discrete_map={"Lifestyle only": LIFESTYLE, "Circumstances only": CIRCUMSTANCE,
+                                                  "Both together": COMBINED})
+            fig_roc.add_shape(type="line", x0=0, y0=0, x1=100, y1=100, line=dict(dash="dash", color="#9A9880"))
+            fig_roc.update_traces(line_width=3)
+            fig_roc.update_layout(xaxis_title="Unhealthy people wrongly flagged as healthy (%)",
+                                  yaxis_title="Healthy people correctly caught (%)",
+                                  xaxis_range=[0, 100], yaxis_range=[0, 100], height=420,
+                                  legend_orientation="h", legend_y=-0.25)
+            st.plotly_chart(style_fig(fig_roc), width="stretch", key=f"roc_{outcome}")
+        show_headline(model, numbers=(3, 4), parts=("side",))
+
         with st.expander("See every factor"):
             st.write(
                 "Pick a side, then click through the factors. Each bar is the predicted share if everyone "
@@ -1517,58 +1537,26 @@ elif page == "What Is Associated With Health?":
                 width="stretch", hide_index=True,
             )
  
-    st.markdown(
-        "<div class='note'><strong>Important limitation:</strong> These data are observational and "
-        "cross-sectional. The results describe associations, not cause and effect. Poor health can "
-        "also shape circumstances, for example by making it harder to work.</div>",
-        unsafe_allow_html=True,
-    )
- 
 elif page == "Conclusion":
-    section_title(
-        "Conclusion",
-        "So, is your health really your choice?",
-        "Health is connected to both the habits people report and the circumstances they live in."
-    )
-    st.write(
-        "This project compared five lifestyle factors (sleep, exercise, fruit, vegetables, and smoking) with "
-        "nine circumstances: income, food insecurity, housing bills, transportation, education, employment, "
-        "neighborhood safety, cost of care, and health coverage."
-    )
-
-    model = load_association_results()
-    if model is not None and not model["results"].empty:
-        show_headline(model, numbers=(1, 2))
-        predicted = model["predicted"]
-        spans = []
-        for factor, rows in predicted.groupby("Factor", sort=False):
-            low = rows.loc[rows["Predicted % healthy"].idxmin()]
-            high = rows.loc[rows["Predicted % healthy"].idxmax()]
-            spans.append((high["Predicted % healthy"] - low["Predicted % healthy"], factor, rows["Side"].iloc[0], low, high))
-        spans = sorted(spans, key=lambda item: item[0], reverse=True)[:5]
-        if spans:
-            kicker("The factors with the biggest gaps", 3)
-            for gap, factor, side, low, high in spans:
-                pill = "pill-life" if side == "Lifestyle" else "pill-circ"
-                st.markdown(
-                    f"<p><span class='pill {pill}'>{side.upper()}</span> <strong>{html_safe(factor)}:</strong> "
-                    f"{low['Predicted % healthy']:.0f}% predicted good health for <em>{html_safe(low['Group'])}</em> "
-                    f"vs. {high['Predicted % healthy']:.0f}% for <em>{html_safe(high['Group'])}</em>, "
-                    f"a gap of <strong>{gap:.0f} points</strong>.</p>",
-                    unsafe_allow_html=True)
-
     st.markdown(
-        "<div class='footer'><div class='kicker'>So, is it your choice?</div>"
-        "<h2>Health is personal, but it is also shaped by the opportunities and resources available to us.</h2>"
-        "<ul><li><strong>Both sides matter</strong>, and together they explain the most.</li>"
-        "<li><strong>Opportunity is not equal</strong>: circumstances set the wider range.</li>"
-        "<li><strong>Association, not causation</strong>: these are patterns, not proof.</li></ul>"
-        "<div class='limits'><strong>Limits:</strong> observational, cross-sectional, self-reported; poor health "
-        "can also shape circumstances. <strong>Source:</strong> CDC Behavioral Risk Factor Surveillance System "
-        "(BRFSS), 2025.</div></div>",
+        "<h1 style='font-weight:800'>So, is your health really your choice?</h1>",
         unsafe_allow_html=True,
     )
-
+    st.markdown(
+        "<div class='box' style='padding:24px 30px;background:#F7E3D7;border:2px solid #DB916F'>"
+        "<p style='font-size:1.15rem;line-height:1.7;margin:0'><b style='font-family:Fraunces,Georgia,serif;font-size:2rem;color:#AE5634'>Partly.</b> This project compared five lifestyle "
+        "factors (sleep, exercise, fruit, vegetables, and smoking) with nine circumstances (income, food "
+        "insecurity, housing bills, transportation, education, employment, neighborhood safety, cost of care, "
+        "and health coverage). We learned that <b>health is personal, but it is strongly shaped by the "
+        "opportunities and resources available to us.</b> Together, habits and circumstances explain the most.</p></div>"
+        "<div class='pq' style='margin:14px 0 18px;padding:18px 24px;font-weight:400;border:2px solid #8C9B52;border-radius:22px'>"
+        "<p style='font-size:1.15rem;line-height:1.7;margin:0'>Knowing both sides gives you power: the habits you "
+        "can build, and the resources you can seek out or speak up for. <b>Small daily choices, paired with "
+        "awareness of what shapes them, can move your own and others' health forward.</b></p></div>",
+        unsafe_allow_html=True,
+    )
+    st.caption("Limits: observational, cross-sectional, self-reported; poor health can also shape circumstances. "
+               "Source: CDC Behavioral Risk Factor Surveillance System (BRFSS), 2025.")
 
 def _navigate_to_page(target_page):
     st.session_state["page_navigation"] = target_page
@@ -1592,9 +1580,7 @@ if page in PAGE_ORDER and page != PAGE_ORDER[-1]:
         )
 
 
-# After "Next page", jump to the top of the new page. Streamlit keeps the old
-# scroll position on its own, so a tiny script scrolls the page back up.
-if st.session_state.pop("scroll_to_top", False):  # only right after the click
+if st.session_state.pop("scroll_to_top", False):
     import streamlit.components.v1 as components
     components.html(
         f"""<script>
